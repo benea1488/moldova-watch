@@ -1,6 +1,6 @@
-# Moldova Watch — 2026-11-21
+# Moldova Watch — 2026-11-22
 
-*1 semnale noi din 1 surse.*
+*2 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
@@ -10,23 +10,24 @@
 
 ## ⭐ Priority
 
-- [[Ziarul de Garda] VIDEO/ Dronă deasupra Chișinăului | Cutremur de 5,7 grade | Întoarcerea lui Krasnoselski de la Moscova | Stoianoglo și Gagauz, duel în turul doi al alegerilor din Autonomia Găgăuză | Bunuri imobile ale lui Șor, scoase la licitație | SĂPTĂMÂNA DE GARDĂ](https://www.zdg.md/video/video-drone-peste-r-moldova-detalii-despre-cel-mai-mare-cutremur-din-ultimii-ani-intoarcerea-lui-vadim-krasnoselski-de-la-moscova-stoianoglo-si-gagauz-duel-in-turul-doi-al-alegerilor-din/) (Sat, 21 No) — Ilan Shor, Alexandr Stoianoglo, Vadim Krasnoselsky **[15.1]**
+- [[Ziarul de Garda] Angajări fără concurs, premii și bonusuri nejustificate. Cazul Anastasia Taburceanu, de la Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe](https://www.zdg.md/stiri/angajari-fara-concurs-premii-si-bonusuri-nejustificate-cazul-anastasia-taburceanu-de-la-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-pod/) (Sun, 22 No) — Maia Sandu **[7.9]**
+- [[Ziarul de Garda] „Fără concurs, fără nimic”. Cum a ajuns Dorin Recean în Consiliul de administrație al Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe](https://www.zdg.md/stiri/fara-concurs-fara-nimic-cum-a-ajuns-dorin-recean-in-consiliul-de-administratie-al-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-podcast-zdce/) (Sun, 22 No) — Maia Sandu **[7.9]**
 
 ## 👤 Pe entitate
 
-### Ilan Shor (1)
-- [[Ziarul de Garda] VIDEO/ Dronă deasupra Chișinăului | Cutremur de 5,7 grade | Întoarcerea lui Krasnoselski de la Moscova | Stoianoglo și Gagauz, duel în turul doi al alegerilor din Autonomia Găgăuză | Bunuri imobile ale lui Șor, scoase la licitație | SĂPTĂMÂNA DE GARDĂ](https://www.zdg.md/video/video-drone-peste-r-moldova-detalii-despre-cel-mai-mare-cutremur-din-ultimii-ani-intoarcerea-lui-vadim-krasnoselski-de-la-moscova-stoianoglo-si-gagauz-duel-in-turul-doi-al-alegerilor-din/) (Sat, 21 No) — Ilan Shor, Alexandr Stoianoglo, Vadim Krasnoselsky
-
-### Alexandr Stoianoglo (1)
-- [[Ziarul de Garda] VIDEO/ Dronă deasupra Chișinăului | Cutremur de 5,7 grade | Întoarcerea lui Krasnoselski de la Moscova | Stoianoglo și Gagauz, duel în turul doi al alegerilor din Autonomia Găgăuză | Bunuri imobile ale lui Șor, scoase la licitație | SĂPTĂMÂNA DE GARDĂ](https://www.zdg.md/video/video-drone-peste-r-moldova-detalii-despre-cel-mai-mare-cutremur-din-ultimii-ani-intoarcerea-lui-vadim-krasnoselski-de-la-moscova-stoianoglo-si-gagauz-duel-in-turul-doi-al-alegerilor-din/) (Sat, 21 No) — Ilan Shor, Alexandr Stoianoglo, Vadim Krasnoselsky
-
-### Vadim Krasnoselsky (1)
-- [[Ziarul de Garda] VIDEO/ Dronă deasupra Chișinăului | Cutremur de 5,7 grade | Întoarcerea lui Krasnoselski de la Moscova | Stoianoglo și Gagauz, duel în turul doi al alegerilor din Autonomia Găgăuză | Bunuri imobile ale lui Șor, scoase la licitație | SĂPTĂMÂNA DE GARDĂ](https://www.zdg.md/video/video-drone-peste-r-moldova-detalii-despre-cel-mai-mare-cutremur-din-ultimii-ani-intoarcerea-lui-vadim-krasnoselski-de-la-moscova-stoianoglo-si-gagauz-duel-in-turul-doi-al-alegerilor-din/) (Sat, 21 No) — Ilan Shor, Alexandr Stoianoglo, Vadim Krasnoselsky
+### Maia Sandu (2)
+- [[Ziarul de Garda] Angajări fără concurs, premii și bonusuri nejustificate. Cazul Anastasia Taburceanu, de la Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe](https://www.zdg.md/stiri/angajari-fara-concurs-premii-si-bonusuri-nejustificate-cazul-anastasia-taburceanu-de-la-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-pod/) (Sun, 22 No) — Maia Sandu
+- [[Ziarul de Garda] „Fără concurs, fără nimic”. Cum a ajuns Dorin Recean în Consiliul de administrație al Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe](https://www.zdg.md/stiri/fara-concurs-fara-nimic-cum-a-ajuns-dorin-recean-in-consiliul-de-administratie-al-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-podcast-zdce/) (Sun, 22 No) — Maia Sandu
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (1)
-- [[Ziarul de Garda] VIDEO/ Dronă deasupra Chișinăului | Cutremur de 5,7 grade | Întoarcerea lui Krasnoselski de la Moscova | Stoianoglo și Gagauz, duel în turul doi al alegerilor din Autonomia Găgăuză | Bunuri imobile ale lui Șor, scoase la licitație | SĂPTĂMÂNA DE GARDĂ](https://www.zdg.md/video/video-drone-peste-r-moldova-detalii-despre-cel-mai-mare-cutremur-din-ultimii-ani-intoarcerea-lui-vadim-krasnoselski-de-la-moscova-stoianoglo-si-gagauz-duel-in-turul-doi-al-alegerilor-din/) (Sat, 21 No) — Ilan Shor, Alexandr Stoianoglo, Vadim Krasnoselsky
+### MD Press (2)
+- [[Ziarul de Garda] Angajări fără concurs, premii și bonusuri nejustificate. Cazul Anastasia Taburceanu, de la Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe](https://www.zdg.md/stiri/angajari-fara-concurs-premii-si-bonusuri-nejustificate-cazul-anastasia-taburceanu-de-la-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-pod/) (Sun, 22 No) — Maia Sandu
+- [[Ziarul de Garda] „Fără concurs, fără nimic”. Cum a ajuns Dorin Recean în Consiliul de administrație al Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe](https://www.zdg.md/stiri/fara-concurs-fara-nimic-cum-a-ajuns-dorin-recean-in-consiliul-de-administratie-al-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-podcast-zdce/) (Sun, 22 No) — Maia Sandu
+
+## ⚠️ Erori la fetch
+
+- GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))
 
 ---
-_Generat automat de moldova-watch la 2026-11-21T14:50:51.610687+00:00._
+_Generat automat de moldova-watch la 2026-11-22T14:47:12.443503+00:00._

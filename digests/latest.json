@@ -1,24 +1,38 @@
 {
-  "generated": "2026-11-21T14:50:51.611259+00:00",
-  "count": 1,
+  "generated": "2026-11-22T14:47:12.443970+00:00",
+  "count": 2,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] VIDEO/ Dronă deasupra Chișinăului | Cutremur de 5,7 grade | Întoarcerea lui Krasnoselski de la Moscova | Stoianoglo și Gagauz, duel în turul doi al alegerilor din Autonomia Găgăuză | Bunuri imobile ale lui Șor, scoase la licitație | SĂPTĂMÂNA DE GARDĂ",
-      "url": "https://www.zdg.md/video/video-drone-peste-r-moldova-detalii-despre-cel-mai-mare-cutremur-din-ultimii-ani-intoarcerea-lui-vadim-krasnoselski-de-la-moscova-stoianoglo-si-gagauz-duel-in-turul-doi-al-alegerilor-din/",
-      "date": "Sat, 21 Nov 2026 07:00:00 +0000",
-      "summary": "R. Moldova a fost zguduită la propriu și la figurat de dronele rusești care au zburat deasupra localităților noastre, precum și de cel mai puternic cutremur din ultimii ani. Tot în această ediție vă prezentăm detalii despre bunurile imobile ale lui Ilan Șor scoase la licitație pentru a recupera o pa",
+      "title": "[Ziarul de Garda] Angajări fără concurs, premii și bonusuri nejustificate. Cazul Anastasia Taburceanu, de la Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe",
+      "url": "https://www.zdg.md/stiri/angajari-fara-concurs-premii-si-bonusuri-nejustificate-cazul-anastasia-taburceanu-de-la-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-pod/",
+      "date": "Sun, 22 Nov 2026 14:35:08 +0000",
+      "summary": "Anastasia Taburceanu, verișoara președintei Maia Sandu, a fost angajată fără concurs, la fel ca în majoritatea cazurilor de angajări făcute în ultimii ani la Moldatsa, a declarat deputatul Dinu Plîngău, președintele Comisiei parlamentare de anchetă pentru examinarea activității unor întreprinderi de",
       "entities": [
-        "Ilan Shor",
-        "Alexandr Stoianoglo",
-        "Vadim Krasnoselsky"
+        "Maia Sandu"
       ],
       "tags": [],
-      "score": 15.1,
+      "score": 7.9,
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "17236f905b095abf"
+      "uid": "712a132e793903e0"
+    },
+    {
+      "source": "MD Press",
+      "title": "[Ziarul de Garda] „Fără concurs, fără nimic”. Cum a ajuns Dorin Recean în Consiliul de administrație al Moldatsa. Dinu Plîngău, președintele Comisiei parlamentare de anchetă privind întreprinderile de stat, la Podcast ZdCe",
+      "url": "https://www.zdg.md/stiri/fara-concurs-fara-nimic-cum-a-ajuns-dorin-recean-in-consiliul-de-administratie-al-moldatsa-dinu-plingau-presedintele-comisiei-parlamentare-de-ancheta-privind-intreprinderile-de-stat-la-podcast-zdce/",
+      "date": "Sun, 22 Nov 2026 10:52:00 +0000",
+      "summary": "Deputatul Dinu Plîngău, președintele Comisiei parlamentare de anchetă pentru examinarea activității unor întreprinderi de stat, a declarat în cadrul Podcast ZdCe, de la Ziarul de Gardă, că fostul prim-ministru Dorin Recean, în prezent emisar special al președintei Maia Sandu, a fost numit în Consili",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "Ziarul de Garda"
+      },
+      "uid": "14b8ea95be0167d5"
     }
   ],
   "momentum": [
@@ -35,5 +49,7 @@
       4
     ]
   ],
-  "errors": []
+  "errors": [
+    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
+  ]
 }
