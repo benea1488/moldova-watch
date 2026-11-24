@@ -1,79 +1,32 @@
 {
-  "generated": "2026-11-23T18:34:17.783693+00:00",
-  "count": 4,
+  "generated": "2026-11-24T18:02:08.131579+00:00",
+  "count": 1,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] Maia Sandu a discutat cu Mark Rutte, la Berlin, despre cooperarea R. Moldova cu NATO și securitatea regională",
-      "url": "https://www.zdg.md/stiri/maia-sandu-a-discutat-cu-mark-rutte-la-berlin-despre-cooperarea-r-moldova-cu-nato-si-securitatea-regionala/",
-      "date": "Mon, 23 Nov 2026 14:40:53 +0000",
-      "summary": "Președinta Maia Sandu a avut luni, 23 noiembrie, la Berlin, o întrevedere cu Secretarul General al Organizației Tratatului Atlanticului de Nord (NATO), Mark Rutte, în cadrul sesiunii anuale a Adunării Parlamentare a NATO, anunță Președinția. În cadrul discuțiilor, cei doi oficiali au trecut în revis",
+      "title": "[NewsMaker] Каким политикам граждане Молдовы доверяют больше всего? Опрос IRI",
+      "url": "https://newsmaker.md/ru/kakim-politikam-jiteli-moldovy-doveryayut-bolshe-vsego-opros-iri",
+      "date": "Tue, 24 Nov 2026 15:29:33 +0000",
+      "summary": "Президент Молдовы Майя Санду возглавила рейтинг политиков, которым жители страны доверяют больше всего. За ней следуют лидер Партии социалистов Игорь Додон и лидер партии «Демократия дома» Василе Костюк. При этом мэр Кишинева Ион Чебан получил больше всего положительных оценок среди политиков, включ",
       "entities": [
+        "Igor Dodon",
         "Maia Sandu"
       ],
       "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "9a8c9f29407980ab"
-    },
-    {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] Maia Sandu, laureata premiului „Femei pentru pace și securitate” al Adunării Parlamentare a NATO. Discursul președintei la Berlin",
-      "url": "https://www.zdg.md/stiri/maia-sandu-laureata-premiului-femei-pentru-pace-si-securitate-al-adunarii-parlamentare-a-nato-discursul-presedintei-la-berlin/",
-      "date": "Mon, 23 Nov 2026 11:59:40 +0000",
-      "summary": "Președinta Maia Sandu a declarat în discursul rostit la sesiunea anuală a Adunării Parlamentare a NATO, la Berlin, că „Rusia duce două războaie care se alimentează reciproc: unul convențional, împotriva Ucrainei, și unul cognitiv, împotriva democrațiilor europene și a statelor NATO”. De asemenea, în",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "ee0b49e052dd66f4"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Россия рвется к власти в Молдове?/ Приднестровье откатилось на 24 года/ В Кишиневе пошел снег",
-      "url": "https://newsmaker.md/ru/video-rossiya-rvetsya-k-vlasti-v-moldove-pridnestrove-otkatilos-na-24-goda-v-kishineve-poshel-sneg",
-      "date": "Mon, 23 Nov 2026 17:32:44 +0000",
-      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker!Темы выпуска:— Майя Санду удостоена премии «Женщины за мир и безопасность»— Бабич в ответ Костюку: «Он стал защитником Шора»— Герман: Нарушений в деле Трубки пока не выявили— Экс-руководителей аэропорта Кишинёва приговорили к 5 годам тюрьмы— Э",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 7.9,
+      "score": 11.1,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "19347598c6e44851"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Санду встретилась с генсеком НАТО в Берлине. Рютте поддержал укрепление обороноспособности Молдовы",
-      "url": "https://newsmaker.md/ru/sandu-vstretilas-s-gensekom-nato-v-berline-ryutte-podderjal-ukreplenie-oboronosposobnosti-moldovy",
-      "date": "Mon, 23 Nov 2026 16:21:04 +0000",
-      "summary": "Президент Молдовы Майя Санду 23 ноября встретилась в Берлине с генеральным секретарем НАТО Марком Рютте. Стороны обсудили сотрудничество Молдовы с Североатлантическим альянсом и ситуацию с безопасностью в регионе на фоне войны России против Украины. Рютте выразил поддержку усилиям Молдовы по укрепле",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "37980e3ac4530e15"
+      "uid": "8f33a082a4ac7648"
     }
   ],
   "momentum": [
     [
-      "Vadim Krasnoselsky",
-      6
+      "Maia Sandu",
+      7
     ],
     [
-      "Maia Sandu",
+      "Vadim Krasnoselsky",
       6
     ],
     [
