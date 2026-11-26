@@ -1,13 +1,45 @@
 {
-  "generated": "2026-11-25T17:31:38.553744+00:00",
-  "count": 1,
+  "generated": "2026-11-26T17:10:39.901518+00:00",
+  "count": 4,
   "items": [
     {
       "source": "MD Press",
-      "title": "[NewsMaker] «Да, я офицер и боец». Как кандидаты в башканы Гагаузии готовы «биться» за голоса — версии Стояногло и Гагауза",
-      "url": "https://newsmaker.md/ru/kak-nasha-slovesnaya-bataliya-splotit-jitelei-avtonomii-chto-gagauz-i-stoyanoglo-zayavili-o-vozmojnyh-debatah",
-      "date": "Wed, 25 Nov 2026 14:59:37 +0000",
-      "summary": "Кандидат в башканы Гагаузии Александр Стояногло заявил о готовности участвовать в предвыборных дебатах со своим соперником Федором Гагаузом. Однако он предложил обсуждать проблемы автономии, а не друг друга. В ответ кандидат от Партии социалистов (ПСРМ) Федор Гагауз прямо не отказался от дебатов, но",
+      "title": "[NewsMaker] «У нас довольно хорошие отношения». Додон объяснил, почему поздравил патриарха Кирилла с днем рождения",
+      "url": "https://newsmaker.md/ru/u-nas-dovolno-horoshie-otnosheniya-dodon-obyasnil-pochemu-pozdravil-patriarha-kirilla-s-dnem-rojdeniya",
+      "date": "Thu, 26 Nov 2026 16:16:29 +0000",
+      "summary": "Лидер Партии социалистов и депутат Игорь Додон заявил, что поддерживает «довольно хорошие личные отношения» с патриархом России Кириллом, которого на прошлой неделе поздравил с днем рождения. На вопрос NewsMaker, не смущает ли его то, что патриарх поддерживает войну России против Украины и призывал ",
+      "entities": [
+        "Igor Dodon"
+      ],
+      "tags": [],
+      "score": 8.7,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "b555d8f0456e6831"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] Рейтинги партий и президентские выборы: как Додон, Усатый и Костюк прокомментировали опрос IRI",
+      "url": "https://newsmaker.md/ru/reitingi-partii-i-prezidentskie-vybory-kak-usatyi-kostyuk-i-dodon-prokommentirovali-opros-iri",
+      "date": "Thu, 26 Nov 2026 14:19:34 +0000",
+      "summary": "Лидер «Нашей партии» Ренато Усатый считает, что реальный уровень поддержки его политформирования покажут только выборы. Лидер партии «Демократия дома» Василе Костюк и лидер Партии социалистов Игорь Додон, вошедшие в число политиков с наибольшим уровнем доверия по результатам опроса Международного ре",
+      "entities": [
+        "Igor Dodon"
+      ],
+      "tags": [],
+      "score": 8.7,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "d486feec3f28a641"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] (ВИДЕО) Молодая Гагаузия: какая она? Стояногло, Гагауз и выбор нового поколения / RealPolitik",
+      "url": "https://newsmaker.md/ru/video-molodaya-gagauziya-kakaya-ona-stoyanoglo-gagauz-i-vybor-novogo-pokoleniya-realpolitik",
+      "date": "Thu, 26 Nov 2026 15:02:00 +0000",
+      "summary": "Стояногло или Гагауз? В это воскресенье Гагаузия выберет нового башкана. Но могут ли результаты этих выборов изменить что-то в жизни автономии? Почему молодые в Гагаузии не ходят голосовать? Действительно ли новое поколение гагаузов иначе смотрит на Россию, Европу и отношения с Кишиневом? Или надежд",
       "entities": [
         "Alexandr Stoianoglo"
       ],
@@ -16,7 +48,23 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "51f554eba73762bc"
+      "uid": "aedaa7e3c38bb9f8"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] Газ из Черного моря покроет около четверти суточного потребления Молдовы. Поставки начнутся после запуска проекта Neptun Deep",
+      "url": "https://newsmaker.md/ru/gaz-iz-chernogo-morya-pokroet-okolo-chetverti-sutochnogo-potrebleniya-moldovy-postavki-nachnutsya-posle-zapuska-proekta-neptun-deep",
+      "date": "Thu, 26 Nov 2026 16:32:13 +0000",
+      "summary": "Природный газ из черноморского проекта Neptun Deep сможет покрывать около четверти суточного потребления Молдовы в рамках трехлетнего контракта, который Energocom подписал с компанией OMV Petrom. Поставки начнутся после ввода месторождения в эксплуатацию &#8212; ориентировочно в 2027 году. Об этом с",
+      "entities": [
+        "Energie / Gazprom / Moldovagaz"
+      ],
+      "tags": [],
+      "score": 6.1,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "59716b016b939921"
     }
   ],
   "momentum": [
@@ -29,12 +77,16 @@
       6
     ],
     [
+      "Igor Dodon",
+      6
+    ],
+    [
       "Alexandr Stoianoglo",
       5
     ],
     [
-      "Igor Dodon",
-      4
+      "Energie / Gazprom / Moldovagaz",
+      3
     ]
   ],
   "errors": [
