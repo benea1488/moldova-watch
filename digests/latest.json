@@ -1,43 +1,106 @@
 {
-  "generated": "2026-11-27T16:53:18.624741+00:00",
-  "count": 1,
+  "generated": "2026-11-28T15:45:33.189148+00:00",
+  "count": 5,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] Completul care examinează dosarul „Frauda bancară”, în care este vizat, printre alții, ex-guvernatorul BNM, Dorin Drăguțanu – modificat",
-      "url": "https://www.zdg.md/stiri/completul-care-examineaza-dosarul-frauda-bancara-in-care-este-vizat-printre-altii-ex-guvernatorul-bnm-dorin-dragutanu-modificat/",
-      "date": "Fri, 27 Nov 2026 14:09:00 +0000",
-      "summary": "Aliona Postu este magistrata care va examina, în continuare, alături de judecătorii Liliana Cușcă și Alexandru Negru, dosarul „Frauda bancară”, episoadele în care sunt inculpați foștii șefi ai Băncii Naționale a Moldovei (BNM), dar și alți bancheri. Schimbarea a fost impusă de plecarea din sistem, c",
+      "title": "[NewsMaker] Россия берет реванш в Гагаузии, PAS теряет власть, Додон ждет войны / «Разборка» c Екатериной Дубасовой",
+      "url": "https://newsmaker.md/ru/rossiya-beret-revansh-v-gagauzii-pas-teryaet-vlast-dodon-jdet-voiny-razborka",
+      "date": "Sat, 28 Nov 2026 08:00:00 +0000",
+      "summary": "В молдавском парламенте делили бюджетную плацинду и выясняли, кто из депутатов «щенок», а кто кормил собак Санду. Премьер Тофан заявил, что он не Дед Мороз, но депутатов без подарков не оставят – их зарплаты вырастут более чем вдвое. Россия боится провокаций со стороны Молдовы, а Додон опять пугает ",
       "entities": [
-        "Frauda bancara (miliardul furat)"
+        "Igor Dodon",
+        "Maia Sandu"
       ],
       "tags": [],
-      "score": 6.9,
+      "score": 11.1,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "6e4877872bb7ee42"
+    },
+    {
+      "source": "MD Press",
+      "title": "[Ziarul de Garda] Editorial/ De la amenințări la sancțiuni: ce instrumente legale are Chișinăul pentru a-l sancționa pe Krasnoselski",
+      "url": "https://www.zdg.md/blog/editoriale/de-la-amenintari-la-sanctiuni-ce-instrumente-legale-are-chisinaul-pentru-a-l-sanctiona-pe-krasnoselski/",
+      "date": "Sat, 28 Nov 2026 09:53:00 +0000",
+      "summary": "Moscova nu-și ascunde spionii, ba chiar îi decorează în văzul tuturor. Decorat la Kremlin de Vladimir Putin, Vadim Krasnoselski se întoarce liniștit în R. Moldova, tranzitează aeroportul de la Chișinău și ajunge în regiunea transnistreană. Când autoritățile moldovenești anunță că îi vor interzice să",
+      "entities": [
+        "Vadim Krasnoselsky"
+      ],
+      "tags": [],
+      "score": 8.7,
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "8d7b5faba6ffb294"
+      "uid": "7aa675e76be83faa"
+    },
+    {
+      "source": "MD Press",
+      "title": "[Ziarul de Garda] Maia Sandu respinge informațiile despre o eventuală „federalizare a R. Moldova”",
+      "url": "https://www.zdg.md/stiri/maia-sandu-respinge-informatiile-despre-o-eventuala-federalizare-a-r-moldova/",
+      "date": "Sat, 28 Nov 2026 12:49:00 +0000",
+      "summary": "„Nu s-a discutat, nu s-a confirmat această informație din toate sursele, oameni care au participat la această discuție”, a declarat președinta Maia Sandu în cadrul ediției din 25 noiembrie 2026 a emisiunii „Secretele Puterii” de la Jurnal TV, cu referire la presupuse discuții despre propunere Federa",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "Ziarul de Garda"
+      },
+      "uid": "46477b3ce57dfe6a"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] «Затем пришла советская оккупация, и мы воспринимали Румынию как нечто запретное». Санду об Унире и «общем европейском будущем с румынской идентичностью»",
+      "url": "https://newsmaker.md/ru/zatem-prishla-sovetskaya-okkupacziya-i-my-vosprinimali-rumyniyu-kak-nechto-zapretnoe-sandu-ob-unire-i-obshem-evropeiskom-budushem-s-rumynskoi-identichnostyu",
+      "date": "Sat, 28 Nov 2026 10:24:20 +0000",
+      "summary": "Президент Майя Санду заявила, что пока Молдова и Румыния будут гордиться друг другом и помогать друг другу, их общее европейское будущее будет таким, каким его представляли участники Великого объединения (Унири) в 1918 году: свободным, с гражданским достоинством и румынской идентичностью. Об этом Са",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "d906a7503900a7bc"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] Стояногло или Гагауз? Кто выиграет Гагаузию",
+      "url": "https://newsmaker.md/ru/stoyanoglo-ili-gagauz-kto-vyigraet-v-avtonomii",
+      "date": "Fri, 27 Nov 2026 21:30:00 +0000",
+      "summary": "29 ноября Гагаузия выберет нового башкана. Во второй тур вышли независимый кандидат Александр Стояногло и Федор Гагауз, которого поддерживает Партия социалистов (ПСРМ). Стояногло с большим отрывом выиграл первый тур, но Гагаузу удалось заручиться поддержкой большинства бывших соперников. У кого из н",
+      "entities": [
+        "Alexandr Stoianoglo"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "48776cb1ef108268"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      7
+      10
+    ],
+    [
+      "Vadim Krasnoselsky",
+      6
+    ],
+    [
+      "Alexandr Stoianoglo",
+      6
     ],
     [
       "Igor Dodon",
       6
-    ],
-    [
-      "Vadim Krasnoselsky",
-      5
-    ],
-    [
-      "Alexandr Stoianoglo",
-      5
     ]
   ],
-  "errors": [
-    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
-  ]
+  "errors": []
 }
