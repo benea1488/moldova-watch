@@ -1,92 +1,34 @@
 {
-  "generated": "2026-11-30T19:35:04.062386+00:00",
-  "count": 5,
+  "generated": "2026-12-02T03:14:02.969020+00:00",
+  "count": 1,
   "items": [
     {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] Maia Sandu s-a întâlnit cu un grup de europarlamentari. Securitatea regională, reformele și extinderea UE, pe agenda discuțiilor",
-      "url": "https://www.zdg.md/stiri/maia-sandu-s-a-intalnit-cu-un-grup-de-europarlamentari-securitatea-regionala-reformele-si-extinderea-ue-pe-agenda-discutiilor/",
-      "date": "Mon, 30 Nov 2026 16:40:38 +0000",
-      "summary": "Președinta R. Moldova, Maia Sandu, a discutat luni, 30 noiembrie, despre situația din țară, securitatea regională, reforme și extinderea Uniunii Europene cu un grup de europarlamentari: Siegfried Mureșan, Krzysztof Brejza, Riho Terras, Maria Grapini, Kristian Vigenin și Jonas Sjöstedt. Oficialii fac",
+      "source": "OpenSanctions",
+      "title": "Mircea Sandu [Person]",
+      "url": "https://www.opensanctions.org/entities/Q1938067/",
+      "date": "2026-12-01T16:20:18",
+      "summary": "Datasets: Wikidata;Wikidata State Enterprise, Institution and Party Leadership",
       "entities": [
         "Maia Sandu"
       ],
       "tags": [],
-      "score": 7.9,
+      "score": 9.4,
       "meta": {
-        "outlet": "Ziarul de Garda"
+        "datasets": [
+          "Wikidata",
+          "Wikidata State Enterprise, Institution and Party Leadership"
+        ],
+        "query": [
+          "Maia Sandu"
+        ]
       },
-      "uid": "9afdeeeb1163283a"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Гагаузия: Стояногло — башкан/НСГ: большинство депутатов независимые/Кишинев готов к сотрудничеству",
-      "url": "https://newsmaker.md/ru/video-gagauziya-stoyanoglo-bashkannsg-bolshinstvo-deputatov-nezavisimyekishinev-gotov-k-sotrudnichestvu",
-      "date": "Mon, 30 Nov 2026 17:29:58 +0000",
-      "summary": "Что происходит в Гагаузии, с какими проблемами сталкиваются жители автономии, и какие решения предлагают местные и центральные власти? NewsMaker рассказывает о главных событиях в автономии: Александр Стояногло победил на выборах башкана Гагаузии Независимый кандидат Александр Стояногло победил во вт",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "3fcfde4ee063cf57"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] «Амбициозная, но достижимая цель». Санду обсудила с евродепутатами завершение переговоров о вступлении в ЕС к 2028 году",
-      "url": "https://newsmaker.md/ru/r",
-      "date": "Mon, 30 Nov 2026 16:43:32 +0000",
-      "summary": "Президент Молдовы Майя Санду 30 ноября провела встречу с группой депутатов Европейского парламента, прибывших в Кишинев для участия в заседании Парламентского комитета по ассоциации РМ — ЕС. Стороны обсудили региональную безопасность, ход реформ и перспективы расширения Евросоюза. Глава государства ",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "42e22baeacee1e26"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Послание ЕС для Стояногло: «Надеемся на конструктивное сотрудничество между Кишиневом и автономией»",
-      "url": "https://newsmaker.md/ru/v-es-o-vyborah-v-gagauzii-nadeemsya-na-konstruktivnoe-sotrudnichestvo-mejdu-kishinevom-i-avtonomiei",
-      "date": "Mon, 30 Nov 2026 16:35:13 +0000",
-      "summary": "ЕС приветствует проведение выборов в Гагаузской автономии в соответствии с конституцией Молдовы. Так пресс-секретарь Европейской службы внешних связей Кристиан Виганд ответил на вопрос IPN, какое послание Еврокомиссия может передать новому башкану Гагаузии, и что ЕС ожидает от него. «Мы приветствуем",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "aca37621a22a8ab7"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Санду поздравила консерваторов с победой на выборах в Испании",
-      "url": "https://newsmaker.md/ru/sandu-pozdravila-konservatorov-s-pobedoi-na-vyborah-v-ispanii",
-      "date": "Mon, 30 Nov 2026 14:29:03 +0000",
-      "summary": "Президент Молдовы Майя Санду поздравила лидера испанской Народной партии Альберто Нуньеса Фейхоо с победой на парламентских выборах. Глава государства назвала Испанию дружественной страной и поблагодарила ее за поддержку европейской интеграции Молдовы. «Поздравляю Альберто Нуньеса Фейхоо с победой н",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "fc292f7e552571fe"
+      "uid": "a07ea7391d293241"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      13
+      14
     ],
     [
       "Alexandr Stoianoglo",
@@ -101,5 +43,7 @@
       4
     ]
   ],
-  "errors": []
+  "errors": [
+    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
+  ]
 }
