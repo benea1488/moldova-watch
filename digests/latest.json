@@ -1,46 +1,88 @@
 {
-  "generated": "2026-12-02T03:14:02.969020+00:00",
-  "count": 1,
+  "generated": "2026-12-03T07:58:45.182527+00:00",
+  "count": 4,
   "items": [
     {
-      "source": "OpenSanctions",
-      "title": "Mircea Sandu [Person]",
-      "url": "https://www.opensanctions.org/entities/Q1938067/",
-      "date": "2026-12-01T16:20:18",
-      "summary": "Datasets: Wikidata;Wikidata State Enterprise, Institution and Party Leadership",
+      "source": "MD Press",
+      "title": "[NewsMaker] (ВИДЕО) На Санду подали в суд/ ФБР ликвидировало сеть мошенников в Кишиневе/ Рекордные морозы в Молдове",
+      "url": "https://newsmaker.md/ru/video-na-sandu-podali-v-sud-fbr-likvidirovalo-set-moshennikov-v-kishineve-rekordnye-morozy-v-moldove",
+      "date": "Wed, 02 Dec 2026 17:51:15 +0000",
+      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker!Темы выпуска:— Новогодние ёлки поступили в продажу. Сколько стоит живая ель— «Сила фермеров» недовольна встречей с Осмокеску: бесполезная дискуссия— ФБР и полиция Молдовы в борьбе с сетями интернет-мошенников— У Молдовы могут появиться антидро",
       "entities": [
         "Maia Sandu"
       ],
       "tags": [],
-      "score": 9.4,
+      "score": 7.9,
       "meta": {
-        "datasets": [
-          "Wikidata",
-          "Wikidata State Enterprise, Institution and Party Leadership"
-        ],
-        "query": [
-          "Maia Sandu"
-        ]
+        "outlet": "NewsMaker"
       },
-      "uid": "a07ea7391d293241"
+      "uid": "676594992adb14e2"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] На Санду подал иск «депутат» Приднестровья.  За лишение гражданства Молдовы",
+      "url": "https://newsmaker.md/ru/deputat-pridnestrovya-podal-isk-na-sandu-za-lishenie-grajdanstva-moldovy",
+      "date": "Wed, 02 Dec 2026 16:34:46 +0000",
+      "summary": "Депутат законодательного органа непризнанной ПМР Андрей Сафонов подал в Кишиневский суд иск против президента Молдовы Майи Санду. Он считает незаконным указ, которым Санду лишила его гражданства Молдовы. «Я&#160;сразу высказал свое твердое убеждение в&#160;незаконности этого документа. Я&#160;родилс",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "f05b2afa849f1fe0"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] «И для жителей Гагаузии будущее — в ЕС». Санду о выборах в автономии и связи с Турцией",
+      "url": "https://newsmaker.md/ru/i-dlya-jitelei-gagauzii-budushee-v-es-sandu-o-vyborah-v-avtonomii-i-svyazi-s-turcziei",
+      "date": "Wed, 02 Dec 2026 14:40:22 +0000",
+      "summary": "Президент Майя Санду назвала Гагаузию мостом между Молдовой и Турцией. Санду в комментарии турецкому изданию «Анадолу» подчеркнула, что «Молдова — наш общий дом, а наше будущее, в том числе Гагаузии — в ЕС». По словам президента, в республике высоко ценят, что Турция через Турецкое агентство по сотр",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "33fbd86c12bf43aa"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] Закупочная цена на газ для Молдовы выросла. Что будет с тарифами?",
+      "url": "https://newsmaker.md/ru/zakupochnaya-czena-na-gaz-dlya-moldovy-vyrosla-chto-budet-s-tarifami",
+      "date": "Wed, 02 Dec 2026 15:30:51 +0000",
+      "summary": "Ориентировочная закупочная цена на газ в декабре составит €88,1 за 1 МВт·ч. Об этом 2 декабря сообщила госкомпания Energocom. В компании отметили, что цена не включает расходы на транспортировку, бронирование мощностей и другие логистические затраты, необходимые для доставки газа до границы Республи",
+      "entities": [
+        "Energie / Gazprom / Moldovagaz"
+      ],
+      "tags": [],
+      "score": 6.1,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "efe2be7b014d7499"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      14
+      17
     ],
     [
       "Alexandr Stoianoglo",
       8
     ],
     [
-      "Vadim Krasnoselsky",
+      "Igor Dodon",
       4
     ],
     [
-      "Igor Dodon",
-      4
+      "Vadim Krasnoselsky",
+      3
     ]
   ],
   "errors": [
