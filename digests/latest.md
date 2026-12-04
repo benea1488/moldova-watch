@@ -1,42 +1,38 @@
-# Moldova Watch — 2026-12-03
+# Moldova Watch — 2026-12-04
 
-*4 semnale noi din 1 surse.*
+*4 semnale noi din 2 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
-- **Maia Sandu** — 17 aparitii
-- **Alexandr Stoianoglo** — 8 aparitii
+- **Maia Sandu** — 19 aparitii
+- **Alexandr Stoianoglo** — 9 aparitii
 - **Igor Dodon** — 4 aparitii
-- **Vadim Krasnoselsky** — 3 aparitii
 
 ## ⭐ Priority
 
-- [[NewsMaker] (ВИДЕО) На Санду подали в суд/ ФБР ликвидировало сеть мошенников в Кишиневе/ Рекордные морозы в Молдове](https://newsmaker.md/ru/video-na-sandu-podali-v-sud-fbr-likvidirovalo-set-moshennikov-v-kishineve-rekordnye-morozy-v-moldove) (Wed, 02 De) — Maia Sandu **[7.9]**
-- [[NewsMaker] На Санду подал иск «депутат» Приднестровья.  За лишение гражданства Молдовы](https://newsmaker.md/ru/deputat-pridnestrovya-podal-isk-na-sandu-za-lishenie-grajdanstva-moldovy) (Wed, 02 De) — Maia Sandu **[7.9]**
-- [[NewsMaker] «И для жителей Гагаузии будущее — в ЕС». Санду о выборах в автономии и связи с Турцией](https://newsmaker.md/ru/i-dlya-jitelei-gagauzii-budushee-v-es-sandu-o-vyborah-v-avtonomii-i-svyazi-s-turcziei) (Wed, 02 De) — Maia Sandu **[7.9]**
-- [[NewsMaker] Закупочная цена на газ для Молдовы выросла. Что будет с тарифами?](https://newsmaker.md/ru/zakupochnaya-czena-na-gaz-dlya-moldovy-vyrosla-chto-budet-s-tarifami) (Wed, 02 De) — Energie / Gazprom / Moldovagaz **[6.1]**
+- [Raluca Sandu [Person]](https://www.opensanctions.org/entities/Q7288404/) (2026-12-03) — Maia Sandu **[9.26]**
+- [[Ziarul de Garda] Maia Sandu, mesaj de felicitare pentru evrei, de Hanuka](https://www.zdg.md/stiri/maia-sandu-mesaj-de-felicitare-pentru-evrei-de-hanuka/) (Fri, 04 De) — Maia Sandu **[7.9]**
+- [[NewsMaker] «Нужно перевернуть страницу шоровской Гагаузии». Тофан о выборах башкана и отношениях с автономией](https://newsmaker.md/ru/hotim-otkrytyh-i-konstruktivnyh-otnoshenii-tofan-o-sotrudnichestve-so-stoyanoglo) (Fri, 04 De) — Alexandr Stoianoglo **[7.9]**
+- [[RISE Moldova] Fact-checking: „Grija” lui Putin pentru moldovenii care muncesc în Rusia](https://www.rise.md/fact-checking-grija-lui-putin-pentru-moldovenii-care-muncesc-in-rusia/) (Fri, 04 De) `leak` **[6.0]**
 
 ## 👤 Pe entitate
 
-### Maia Sandu (3)
-- [[NewsMaker] (ВИДЕО) На Санду подали в суд/ ФБР ликвидировало сеть мошенников в Кишиневе/ Рекордные морозы в Молдове](https://newsmaker.md/ru/video-na-sandu-podali-v-sud-fbr-likvidirovalo-set-moshennikov-v-kishineve-rekordnye-morozy-v-moldove) (Wed, 02 De) — Maia Sandu
-- [[NewsMaker] На Санду подал иск «депутат» Приднестровья.  За лишение гражданства Молдовы](https://newsmaker.md/ru/deputat-pridnestrovya-podal-isk-na-sandu-za-lishenie-grajdanstva-moldovy) (Wed, 02 De) — Maia Sandu
-- [[NewsMaker] «И для жителей Гагаузии будущее — в ЕС». Санду о выборах в автономии и связи с Турцией](https://newsmaker.md/ru/i-dlya-jitelei-gagauzii-budushee-v-es-sandu-o-vyborah-v-avtonomii-i-svyazi-s-turcziei) (Wed, 02 De) — Maia Sandu
+### Maia Sandu (2)
+- [Raluca Sandu [Person]](https://www.opensanctions.org/entities/Q7288404/) (2026-12-03) — Maia Sandu
+- [[Ziarul de Garda] Maia Sandu, mesaj de felicitare pentru evrei, de Hanuka](https://www.zdg.md/stiri/maia-sandu-mesaj-de-felicitare-pentru-evrei-de-hanuka/) (Fri, 04 De) — Maia Sandu
 
-### Energie / Gazprom / Moldovagaz (1)
-- [[NewsMaker] Закупочная цена на газ для Молдовы выросла. Что будет с тарифами?](https://newsmaker.md/ru/zakupochnaya-czena-na-gaz-dlya-moldovy-vyrosla-chto-budet-s-tarifami) (Wed, 02 De) — Energie / Gazprom / Moldovagaz
+### Alexandr Stoianoglo (1)
+- [[NewsMaker] «Нужно перевернуть страницу шоровской Гагаузии». Тофан о выборах башкана и отношениях с автономией](https://newsmaker.md/ru/hotim-otkrytyh-i-konstruktivnyh-otnoshenii-tofan-o-sotrudnichestve-so-stoyanoglo) (Fri, 04 De) — Alexandr Stoianoglo
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (4)
-- [[NewsMaker] (ВИДЕО) На Санду подали в суд/ ФБР ликвидировало сеть мошенников в Кишиневе/ Рекордные морозы в Молдове](https://newsmaker.md/ru/video-na-sandu-podali-v-sud-fbr-likvidirovalo-set-moshennikov-v-kishineve-rekordnye-morozy-v-moldove) (Wed, 02 De) — Maia Sandu
-- [[NewsMaker] На Санду подал иск «депутат» Приднестровья.  За лишение гражданства Молдовы](https://newsmaker.md/ru/deputat-pridnestrovya-podal-isk-na-sandu-za-lishenie-grajdanstva-moldovy) (Wed, 02 De) — Maia Sandu
-- [[NewsMaker] «И для жителей Гагаузии будущее — в ЕС». Санду о выборах в автономии и связи с Турцией](https://newsmaker.md/ru/i-dlya-jitelei-gagauzii-budushee-v-es-sandu-o-vyborah-v-avtonomii-i-svyazi-s-turcziei) (Wed, 02 De) — Maia Sandu
-- [[NewsMaker] Закупочная цена на газ для Молдовы выросла. Что будет с тарифами?](https://newsmaker.md/ru/zakupochnaya-czena-na-gaz-dlya-moldovy-vyrosla-chto-budet-s-tarifami) (Wed, 02 De) — Energie / Gazprom / Moldovagaz
+### MD Press (3)
+- [[Ziarul de Garda] Maia Sandu, mesaj de felicitare pentru evrei, de Hanuka](https://www.zdg.md/stiri/maia-sandu-mesaj-de-felicitare-pentru-evrei-de-hanuka/) (Fri, 04 De) — Maia Sandu
+- [[NewsMaker] «Нужно перевернуть страницу шоровской Гагаузии». Тофан о выборах башкана и отношениях с автономией](https://newsmaker.md/ru/hotim-otkrytyh-i-konstruktivnyh-otnoshenii-tofan-o-sotrudnichestve-so-stoyanoglo) (Fri, 04 De) — Alexandr Stoianoglo
+- [[RISE Moldova] Fact-checking: „Grija” lui Putin pentru moldovenii care muncesc în Rusia](https://www.rise.md/fact-checking-grija-lui-putin-pentru-moldovenii-care-muncesc-in-rusia/) (Fri, 04 De) `leak`
 
-## ⚠️ Erori la fetch
-
-- GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))
+### OpenSanctions (1)
+- [Raluca Sandu [Person]](https://www.opensanctions.org/entities/Q7288404/) (2026-12-03) — Maia Sandu
 
 ---
-_Generat automat de moldova-watch la 2026-12-03T07:58:45.182066+00:00._
+_Generat automat de moldova-watch la 2026-12-04T15:10:59.784258+00:00._
