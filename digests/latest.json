@@ -1,78 +1,7 @@
 {
-  "generated": "2026-12-04T15:10:59.784483+00:00",
-  "count": 4,
-  "items": [
-    {
-      "source": "OpenSanctions",
-      "title": "Raluca Sandu [Person]",
-      "url": "https://www.opensanctions.org/entities/Q7288404/",
-      "date": "2026-12-03T12:40:36",
-      "summary": "Datasets: Graph-based entity tagging;Wikidata",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 9.26,
-      "meta": {
-        "datasets": [
-          "Graph-based entity tagging",
-          "Wikidata"
-        ],
-        "query": [
-          "Maia Sandu"
-        ]
-      },
-      "uid": "732bfaa7c5c024a9"
-    },
-    {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] Maia Sandu, mesaj de felicitare pentru evrei, de Hanuka",
-      "url": "https://www.zdg.md/stiri/maia-sandu-mesaj-de-felicitare-pentru-evrei-de-hanuka/",
-      "date": "Fri, 04 Dec 2026 14:54:45 +0000",
-      "summary": "Evreii din Moldova și din întreaga lume sărbătoresc în aceste zile Hanuka. Șefa statului Maia Sandu a venit cu un mesaj de felicitare cu acest prilej. „Hanuka ne amintește de puterea speranței în vremuri de încercare și de curajul de a apăra libertatea. Și este o sărbătoare care, precum toate tradiț",
-      "entities": [
-        "Maia Sandu"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "fd118b45d27df0b4"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] «Нужно перевернуть страницу шоровской Гагаузии». Тофан о выборах башкана и отношениях с автономией",
-      "url": "https://newsmaker.md/ru/hotim-otkrytyh-i-konstruktivnyh-otnoshenii-tofan-o-sotrudnichestve-so-stoyanoglo",
-      "date": "Fri, 04 Dec 2026 13:29:50 +0000",
-      "summary": "Премьер-министр Молдовы Василе Тофан считает, что после избрания Александра Стояногло башканом Гагаузии у Кишинева появилась возможность начать отношения с автономией с чистого листа. В эфире программы «Территория свободы» на Rlive 3 декабря глава правительства подметил, что прошедшие выборы были зн",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "927c8751781908ae"
-    },
-    {
-      "source": "MD Press",
-      "title": "[RISE Moldova] Fact-checking: „Grija” lui Putin pentru moldovenii care muncesc în Rusia",
-      "url": "https://www.rise.md/fact-checking-grija-lui-putin-pentru-moldovenii-care-muncesc-in-rusia/",
-      "date": "Fri, 04 Dec 2026 08:16:43 +0000",
-      "summary": "În vara anului 2025, cu două luni înainte de alegerile parlamentare din Republica Moldova, președintele rus Vladimir Putin [&#8230;]\nThe post Fact-checking: „Grija” lui Putin pentru moldovenii care muncesc în Rusia appeared first on Rise Moldova.",
-      "entities": [],
-      "tags": [
-        "leak"
-      ],
-      "score": 6.0,
-      "meta": {
-        "outlet": "RISE Moldova"
-      },
-      "uid": "22f1566d864f79a9"
-    }
-  ],
+  "generated": "2026-12-05T15:51:46.129325+00:00",
+  "count": 0,
+  "items": [],
   "momentum": [
     [
       "Maia Sandu",
@@ -80,7 +9,7 @@
     ],
     [
       "Alexandr Stoianoglo",
-      9
+      8
     ],
     [
       "Igor Dodon",
