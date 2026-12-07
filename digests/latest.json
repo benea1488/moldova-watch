@@ -1,44 +1,11 @@
 {
-  "generated": "2026-12-06T15:53:11.195956+00:00",
-  "count": 2,
-  "items": [
-    {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] Consiliul Electoral Central al Găgăuziei a confirmat legalitatea alegerilor și a validat mandatul de bașcan al lui Alexandr Stoianoglo",
-      "url": "https://www.zdg.md/stiri/consiliul-electoral-central-al-gagauziei-a-confirmat-legalitatea-alegerilor-si-a-validat-mandatul-de-bascan-al-lui-alexandr-stoianoglo/",
-      "date": "Sun, 06 Dec 2026 09:28:59 +0000",
-      "summary": "Consiliul Electoral Central al Găgăuziei a confirmat legalitatea alegerilor guvernatorului (bașcanului) și a validat mandatul lui Alexandr Stoianoglo. O hotărâre în acest sens a fost luată sâmbătă, 5 decembrie, se spune într-un comunicat al Comisiei Electorale Centrale (CEC). Decizia a fost luată, p",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "d2b096ada6d7938f"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] ЦИС Гагаузии утвердил итоги выборов башкана и признал мандат Александра Стояногло",
-      "url": "https://newsmaker.md/ru/czis-gagauzii-utverdil-itogi-vyborov-bashkana-i-priznal-mandat-aleksandra-stoyanoglo",
-      "date": "Sun, 06 Dec 2026 09:29:59 +0000",
-      "summary": "Центральный избирательный совет (ЦИС) Гагаузии на заседании 5 декабря подтвердил законность выборов главы автономии и признал действительным мандат независимого кандидата Александра Стояногло. Все избирательные жалобы, поданные в ходе кампании, уже окончательно рассмотрены. Как сообщили в ЦИС Гагауз",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "ae7b22ca4dd986bd"
-    }
-  ],
+  "generated": "2026-12-07T20:01:30.529889+00:00",
+  "count": 0,
+  "items": [],
   "momentum": [
     [
       "Maia Sandu",
-      17
+      13
     ],
     [
       "Alexandr Stoianoglo",
