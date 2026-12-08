@@ -1,11 +1,28 @@
 {
-  "generated": "2026-12-07T20:01:30.529889+00:00",
-  "count": 0,
-  "items": [],
+  "generated": "2026-12-08T18:53:49.637651+00:00",
+  "count": 1,
+  "items": [
+    {
+      "source": "MD Press",
+      "title": "[RISE Moldova] Percheziții la agenția Ministerului Apărării vizată anterior de RISE, pentru licitații trucate",
+      "url": "https://www.rise.md/perchezitii-la-agentia-ministerului-apararii-vizata-anterior-de-rise-pentru-licitatii-trucate/",
+      "date": "Tue, 08 Dec 2026 12:22:17 +0000",
+      "summary": "Mai mulți funcționari de rang înalt din cadrul unei agenții a Ministerului Apărării, precum și oameni de afaceri, [&#8230;]\nThe post Percheziții la agenția Ministerului Apărării vizată anterior de RISE, pentru licitații trucate appeared first on Rise Moldova.",
+      "entities": [],
+      "tags": [
+        "leak"
+      ],
+      "score": 6.0,
+      "meta": {
+        "outlet": "RISE Moldova"
+      },
+      "uid": "87c84d7f4de94725"
+    }
+  ],
   "momentum": [
     [
       "Maia Sandu",
-      13
+      12
     ],
     [
       "Alexandr Stoianoglo",
@@ -13,10 +30,8 @@
     ],
     [
       "Igor Dodon",
-      4
+      3
     ]
   ],
-  "errors": [
-    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
-  ]
+  "errors": []
 }

@@ -1,22 +1,21 @@
-# Moldova Watch — 2026-12-07
+# Moldova Watch — 2026-12-08
 
-*0 semnale noi din 0 surse.*
+*1 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
-- **Maia Sandu** — 13 aparitii
+- **Maia Sandu** — 12 aparitii
 - **Alexandr Stoianoglo** — 10 aparitii
-- **Igor Dodon** — 4 aparitii
+- **Igor Dodon** — 3 aparitii
 
 ## ⭐ Priority
 
-_Nimic nou azi._
+- [[RISE Moldova] Percheziții la agenția Ministerului Apărării vizată anterior de RISE, pentru licitații trucate](https://www.rise.md/perchezitii-la-agentia-ministerului-apararii-vizata-anterior-de-rise-pentru-licitatii-trucate/) (Tue, 08 De) `leak` **[6.0]**
 
 ## 🗂️ Toate, pe sursa
 
-## ⚠️ Erori la fetch
-
-- GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))
+### MD Press (1)
+- [[RISE Moldova] Percheziții la agenția Ministerului Apărării vizată anterior de RISE, pentru licitații trucate](https://www.rise.md/perchezitii-la-agentia-ministerului-apararii-vizata-anterior-de-rise-pentru-licitatii-trucate/) (Tue, 08 De) `leak`
 
 ---
-_Generat automat de moldova-watch la 2026-12-07T20:01:30.529470+00:00._
+_Generat automat de moldova-watch la 2026-12-08T18:53:49.637453+00:00._
