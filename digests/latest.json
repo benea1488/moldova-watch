@@ -1,70 +1,23 @@
 {
-  "generated": "2026-12-09T21:28:21.346257+00:00",
-  "count": 4,
+  "generated": "2026-12-10T23:15:09.987230+00:00",
+  "count": 1,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] O organizație internațională de jurnalism de investigație l-a desemnat pe Ilan Șor Omul Anului 2026 în domeniul crimei organizate și corupției",
-      "url": "https://www.zdg.md/stiri/o-organizatie-internationala-de-jurnalism-de-investigatie-l-a-desemnat-pe-ilan-sor-omul-anului-2026-in-domeniul-crimei-organizate-si-coruptiei/",
-      "date": "Wed, 09 Dec 2026 17:31:14 +0000",
-      "summary": "Cu ocazia Zilei Internaționale Anticorupție, juriul Proiectului de Raportare privind Criminalitatea Organizată și Corupția (OCCRP) l-a desemnat pe oligarhul moldovean fugar Ilan Șor drept Omul Anului 2026 în domeniul crimei organizate și corupției. Cunoscut cândva mai ales pentru rolul său în furtul",
+      "title": "[NewsMaker] Додон: «Стояногло победил на выборах башкана Гагаузии благодаря социалистам»",
+      "url": "https://newsmaker.md/ru/dodon-stoyanoglo-pobedil-na-vyborah-bashkana-gagauzii-blagodarya-soczialistam",
+      "date": "Thu, 10 Dec 2026 19:56:22 +0000",
+      "summary": "Александр Стояногло победил на выборах башкана Гагаузии благодаря кампании, которую два года назад в его поддержку провела Партия социалистов (ПСРМ). Об этом 10 декабря заявил бывший президент Молдовы и лидер социалистов Игорь Додон в программе Puterea a Patra на телеканале N4. По его словам, «именн",
       "entities": [
-        "Ilan Shor"
-      ],
-      "tags": [],
-      "score": 9.5,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "f08a38050a50f9b3"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Эрдоган поздравил Стояногло с избранием на пост башкана Гагаузии",
-      "url": "https://newsmaker.md/ru/erdogan-pozdravil-stoyanoglo-s-izbraniem-na-post-bashkana-gagauzii",
-      "date": "Wed, 09 Dec 2026 18:19:21 +0000",
-      "summary": "Президент Турции Реджеп Тайип Эрдоган провел телефонный разговор с избранным башканом Гагаузии Александром Стояногло и поздравил его с избранием на должность главы автономии. Об этом сам Стояногло сообщил 9 декабря в своем Telegram-канале. Политик поблагодарил турецкого лидера за поздравления и выра",
-      "entities": [
+        "Igor Dodon",
         "Alexandr Stoianoglo"
       ],
       "tags": [],
-      "score": 7.9,
+      "score": 11.1,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "72d9ccf7aa3ec6fc"
-    },
-    {
-      "source": "MD Press",
-      "title": "[RISE Moldova] „Flota rusă din Moldova”, sancționată de SUA după dezvăluirile RISE",
-      "url": "https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise/",
-      "date": "Wed, 09 Dec 2026 14:17:23 +0000",
-      "summary": "Două cetățene moldovence și trei firme locale implicate în gestiunea „flotei din umbră” a Rusiei au fost incluse [&#8230;]\nThe post „Flota rusă din Moldova”, sancționată de SUA după dezvăluirile RISE appeared first on Rise Moldova.",
-      "entities": [],
-      "tags": [
-        "leak"
-      ],
-      "score": 6.0,
-      "meta": {
-        "outlet": "RISE Moldova"
-      },
-      "uid": "fbd07e7f8eac7f2f"
-    },
-    {
-      "source": "MD Press",
-      "title": "[RISE Moldova] Mitropolia Moldovei, fără drept exclusiv de gestiune a sute de biserici istorice",
-      "url": "https://www.rise.md/mitropolia-moldovei-fara-drept-exclusiv-de-gestiune-a-sute-de-biserici-istorice/",
-      "date": "Wed, 09 Dec 2026 07:21:29 +0000",
-      "summary": "Curtea Supremă de Justiție a decis „irevocabil” anularea a două contracte încheiate între Ministerul Culturii și Mitropolia Moldovei. [&#8230;]\nThe post Mitropolia Moldovei, fără drept exclusiv de gestiune a sute de biserici istorice appeared first on Rise Moldova.",
-      "entities": [],
-      "tags": [
-        "leak"
-      ],
-      "score": 6.0,
-      "meta": {
-        "outlet": "RISE Moldova"
-      },
-      "uid": "f6cf3f895ee11c3b"
+      "uid": "16d23ebf927d8f4e"
     }
   ],
   "momentum": [
@@ -75,13 +28,7 @@
     [
       "Alexandr Stoianoglo",
       10
-    ],
-    [
-      "Igor Dodon",
-      3
     ]
   ],
-  "errors": [
-    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
-  ]
+  "errors": []
 }
