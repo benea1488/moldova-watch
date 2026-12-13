@@ -1,45 +1,29 @@
 {
-  "generated": "2026-12-12T22:33:12.952623+00:00",
-  "count": 4,
+  "generated": "2026-12-13T22:01:53.945736+00:00",
+  "count": 3,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] Regizorul român Cristian Mungiu, dublu laureat al premiului Palme d’Or, a devenit cetățean al Republicii Moldova",
-      "url": "https://www.zdg.md/stiri/stiri-sociale/regizorul-roman-cristian-mungiu-dublu-laureat-al-premiului-palme-dor-a-devenit-cetatean-al-republicii-moldova/",
-      "date": "Sat, 12 Dec 2026 16:31:35 +0000",
-      "summary": "Regizorul român Cristian Mungiu, dublu laureat al premiului Palme d’Or la Festivalul Internațional de Film de la Cannes, a obținut cetățenia Republicii Moldova. Decretul privind acordarea cetățeniei a fost semnat de președinta Maia Sandu, a anunțat Președinția sâmbătă, 12 decembrie. Familia maternă ",
+      "title": "[NewsMaker] Красносельский о положительном и отрицательном отношении к выборам в Приднестровье: «Они нас не знают или нагнетают негатив»",
+      "url": "https://newsmaker.md/ru/krasnoselskii-o-polojitelnom-i-otriczatelnom-otnoshenii-v-vyboram-v-pridnestrove-oni-nas-ne-znayut-ili-nagnetayut-negativ",
+      "date": "Sun, 13 Dec 2026 11:51:19 +0000",
+      "summary": "Приднестровский лидер Вадим Красносельский проголосовал в Тирасполе за своего будущего последователя. Отвечая на вопросы журналистов, Красносельский отметил, что отрицательное отношение к выборам в Приднестровье «обозначила Молдова», судя по молдавским СМИ. А «положительное отношение к нашим выборам",
       "entities": [
-        "Maia Sandu"
+        "Vadim Krasnoselsky"
       ],
       "tags": [],
-      "score": 7.9,
+      "score": 8.7,
       "meta": {
-        "outlet": "Ziarul de Garda"
+        "outlet": "NewsMaker"
       },
-      "uid": "b6d595dd85d5b4bb"
+      "uid": "dc5a5347ceb5443d"
     },
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] Chișinăul, deschis spre colaborare cu noua conducere a Găgăuziei. Tofan: „Am încheiat capitolul în care Găgăuzia era condusă de o persoană fără biografie, aflată în conflict cu legea și manipulată de la Moscova”",
-      "url": "https://www.zdg.md/stiri/politic/chisinaul-deschis-spre-colaborare-cu-noua-conducere-a-gagauziei-tofan-am-incheiat-capitolul-in-care-gagauzia-era-condusa-de-o-persoana-fara-biografie-aflata-in-conflict-cu-legea-si-manipu/",
-      "date": "Sat, 12 Dec 2026 15:27:13 +0000",
-      "summary": "Autoritățile de la Chișinău sunt deschise să colaboreze cu noua conducere a Găgăuziei, a declarat prim-ministrul Vasile Tofan, vineri, 11 decembrie, la Comrat, unde a participat la ceremonia de inaugurare a noului bașcan al autonomiei, Alexandr Stoianoglo. Șeful Executivului a vorbit, în cadrul unor",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "d85611d0a4546452"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] «Я ухожу с уверенностью в продолжении начатых реформ». Экс-министр обороны Носатый о достижениях и надеждах",
-      "url": "https://newsmaker.md/ru/ya-predlojil-vernut-oboronu-v-chislo-prioritetov-moldovy-eks-ministr-oborony-anatolii-nosatyi-o-dostijeniyah-i-nadejdah",
-      "date": "Sat, 12 Dec 2026 18:13:52 +0000",
-      "summary": "Президент Майя Санду подписала указ, в котором приняла к сведению заявление об отставке Анатолия Носатого с поста министра обороны по его инициативе. Носатый 12 декабря написал в соцсети о том, что занимал этот пост с искренним желанием внести свой вклад в развитие и модернизацию министерства оборон",
+      "title": "[NewsMaker] Санду предоставила гражданство Молдовы «одному из великих кинематографистов Европы» с молдавскими корнями",
+      "url": "https://newsmaker.md/ru/sandu-predostavila-grajdanstvo-moldovy-odnomu-iz-velikih-kinematografistov-evropy-s-moldavskimi-kornyami",
+      "date": "Sun, 13 Dec 2026 09:34:08 +0000",
+      "summary": "Президент Майя Санду предоставила гражданство Молдовы румынскому режиссеру и сценаристу Кристиану Мунджиу. Как сказала президент, республика признает молдавские корни «одного из великих кинематографистов Европы». Семья по&#160;материнской линии Мунджиу&#160;— родом из&#160;Кагула. «Кристиан Мунджиу&",
       "entities": [
         "Maia Sandu"
       ],
@@ -48,34 +32,40 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "941e063b30935b29"
+      "uid": "dd3f6230f4b062ee"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] «Молдова с вами». Майя Санду выразила соболезнования семьям погибших в Украине и пожелала украинцам сил",
-      "url": "https://newsmaker.md/ru/moldova-s-vami-maiya-sandu-vyrazila-soboleznovaniya-semyam-pogibshih-v-ukraine-i-pojelala-ukrainczam-sil",
-      "date": "Sat, 12 Dec 2026 12:43:46 +0000",
-      "summary": "Президент Молдовы Майя Санду 12 декабря выразила соболезнования семьям погибших в Украине и выступила со словами поддержки в адрес украинского народа. Заявление прозвучало на фоне серии массированных российских ударов по Украине за последние двое суток, в том числе по общественному транспорту в Запо",
+      "title": "[Ziarul de Garda] Gaze mai scumpe cu șapte lei la Energocom? Explicațiile unui expert după acuzațiile deputaților Partidului Nostru",
+      "url": "https://www.zdg.md/stiri/gaze-mai-scumpe-cu-sapte-lei-la-energocom-explicatiile-unui-expert-dupa-acuzatiile-deputatilor-partidului-nostru/",
+      "date": "Sun, 13 Dec 2026 08:15:00 +0000",
+      "summary": "Deputații Partidului Nostru, Alexandr Berlinschii și Constantin Cuiumju au declarat că persoanele care cumpără gaze naturale de la Energocom plătesc cu până la șapte lei mai mult pentru un metru cub, comparativ cu tarifele oferite de unii furnizori alternativi. Într-un video publcat pe Facebook, cei",
       "entities": [
-        "Maia Sandu"
+        "Energie / Gazprom / Moldovagaz"
       ],
       "tags": [],
-      "score": 7.9,
+      "score": 6.1,
       "meta": {
-        "outlet": "NewsMaker"
+        "outlet": "Ziarul de Garda"
       },
-      "uid": "8a18e09a40ea4be4"
+      "uid": "c04cad3c110b40f2"
     }
   ],
   "momentum": [
     [
-      "Alexandr Stoianoglo",
+      "Maia Sandu",
       15
     ],
     [
-      "Maia Sandu",
-      14
+      "Alexandr Stoianoglo",
+      13
+    ],
+    [
+      "Energie / Gazprom / Moldovagaz",
+      3
     ]
   ],
-  "errors": []
+  "errors": [
+    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
+  ]
 }
