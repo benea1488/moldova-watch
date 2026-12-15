@@ -1,29 +1,13 @@
 {
-  "generated": "2026-12-13T22:01:53.945736+00:00",
-  "count": 3,
+  "generated": "2026-12-15T02:22:11.657099+00:00",
+  "count": 1,
   "items": [
     {
       "source": "MD Press",
-      "title": "[NewsMaker] Красносельский о положительном и отрицательном отношении к выборам в Приднестровье: «Они нас не знают или нагнетают негатив»",
-      "url": "https://newsmaker.md/ru/krasnoselskii-o-polojitelnom-i-otriczatelnom-otnoshenii-v-vyboram-v-pridnestrove-oni-nas-ne-znayut-ili-nagnetayut-negativ",
-      "date": "Sun, 13 Dec 2026 11:51:19 +0000",
-      "summary": "Приднестровский лидер Вадим Красносельский проголосовал в Тирасполе за своего будущего последователя. Отвечая на вопросы журналистов, Красносельский отметил, что отрицательное отношение к выборам в Приднестровье «обозначила Молдова», судя по молдавским СМИ. А «положительное отношение к нашим выборам",
-      "entities": [
-        "Vadim Krasnoselsky"
-      ],
-      "tags": [],
-      "score": 8.7,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "dc5a5347ceb5443d"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Санду предоставила гражданство Молдовы «одному из великих кинематографистов Европы» с молдавскими корнями",
-      "url": "https://newsmaker.md/ru/sandu-predostavila-grajdanstvo-moldovy-odnomu-iz-velikih-kinematografistov-evropy-s-moldavskimi-kornyami",
-      "date": "Sun, 13 Dec 2026 09:34:08 +0000",
-      "summary": "Президент Майя Санду предоставила гражданство Молдовы румынскому режиссеру и сценаристу Кристиану Мунджиу. Как сказала президент, республика признает молдавские корни «одного из великих кинематографистов Европы». Семья по&#160;материнской линии Мунджиу&#160;— родом из&#160;Кагула. «Кристиан Мунджиу&",
+      "title": "[NewsMaker] Санду вручила «Орден Почета» представителю Еврокомиссии по вопросам расширения",
+      "url": "https://newsmaker.md/ru/sandu-vruchila-orden-pocheta-predstavitelyu-evrokomissii-po-voprosam-rasshireniya",
+      "date": "Mon, 14 Dec 2026 15:04:01 +0000",
+      "summary": "Президент Майя Санду 14 декабря вручила «Орден Почета» Герту Яну Купману, руководителю Генерального директората Европейской комиссии по вопросам расширения и восточного соседства, который завершает более чем 35-летнюю карьеру в этом учреждении. Награду присудили в знак признания его вклада в продвиж",
       "entities": [
         "Maia Sandu"
       ],
@@ -32,40 +16,22 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "dd3f6230f4b062ee"
-    },
-    {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] Gaze mai scumpe cu șapte lei la Energocom? Explicațiile unui expert după acuzațiile deputaților Partidului Nostru",
-      "url": "https://www.zdg.md/stiri/gaze-mai-scumpe-cu-sapte-lei-la-energocom-explicatiile-unui-expert-dupa-acuzatiile-deputatilor-partidului-nostru/",
-      "date": "Sun, 13 Dec 2026 08:15:00 +0000",
-      "summary": "Deputații Partidului Nostru, Alexandr Berlinschii și Constantin Cuiumju au declarat că persoanele care cumpără gaze naturale de la Energocom plătesc cu până la șapte lei mai mult pentru un metru cub, comparativ cu tarifele oferite de unii furnizori alternativi. Într-un video publcat pe Facebook, cei",
-      "entities": [
-        "Energie / Gazprom / Moldovagaz"
-      ],
-      "tags": [],
-      "score": 6.1,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "c04cad3c110b40f2"
+      "uid": "586f6e51eb0a2d69"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      15
+      13
     ],
     [
       "Alexandr Stoianoglo",
-      13
+      11
     ],
     [
       "Energie / Gazprom / Moldovagaz",
       3
     ]
   ],
-  "errors": [
-    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
-  ]
+  "errors": []
 }
