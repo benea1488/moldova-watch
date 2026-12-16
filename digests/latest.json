@@ -1,13 +1,30 @@
 {
-  "generated": "2026-12-16T02:31:21.128865+00:00",
+  "generated": "2026-12-16T17:29:08.440044+00:00",
   "count": 4,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] Angelica Caraman, numită membră a CEC de președinta Maia Sandu: „Un mandat se încheie, misiunea rămâne aceeași”",
-      "url": "https://www.zdg.md/stiri/angelica-caraman-numita-membra-a-cec-de-presedinta-maia-sandu-un-mandat-se-incheie-misiunea-ramane-aceeasi/",
-      "date": "Tue, 15 Dec 2026 15:59:36 +0000",
-      "summary": "Angelica Caraman a fost numită membră a Comisiei Electorale Centrale (CEC) după expirarea mandatului de președintă a Comisiei. Decretul de numire a fost semnat de președinta Maia Sandu pe 15 decembrie. După publicarea decretului președintei R. Moldova, Angelica Caraman a scris pe Facebook: „La înche",
+      "title": "[NewsMaker] (ВИДЕО) Стояногло присягнул Санду/ «Тарлев» взял минобороны на себя/ Коррупция Молдове не помеха?",
+      "url": "https://newsmaker.md/ru/video-stoyanoglo-prisyagnul-sandu-tarlev-vzyal-minoborony-na-sebya-korrupcziya-moldove-ne-pomeha",
+      "date": "Wed, 16 Dec 2026 13:31:43 +0000",
+      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker!Темы выпуска:— Стояногло вошел в состав правительства. Он принес присягу в президентуре— Герасимов: задержка открытия двух кластеров ЕС не связана со скандалом в Минобороны— Комратское территориальное бюро Госканцелярии остается без руководите",
+      "entities": [
+        "Maia Sandu",
+        "Alexandr Stoianoglo"
+      ],
+      "tags": [],
+      "score": 10.3,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "dace42cf113eb87d"
+    },
+    {
+      "source": "MD Press",
+      "title": "[Ziarul de Garda] Regizorul rus Andrei Zviaghințev a obținut cetățenia R. Moldova prin decret prezidențial",
+      "url": "https://www.zdg.md/stiri/regizorului-rus-andrei-zviaghintev-a-obtinut-cetatenia-r-moldova-prin-decret-prezidential/",
+      "date": "Wed, 16 Dec 2026 13:27:35 +0000",
+      "summary": "Președinta Maia Sandu a semnat pe 16 decembrie decretul privind acordarea cetățeniei R. Moldova regizorului rus Andrei Zviaghințev, exilat din Rusia și declarat „agent străin” de autoritățile ruse. Potrivit șefei statului, Zviaghințev spune în filmele sale adevărul despre Rusia. „De astăzi este cetă",
       "entities": [
         "Maia Sandu"
       ],
@@ -16,30 +33,14 @@
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "cf7bbd2b7fb2f218"
+      "uid": "5799d5dd25950a12"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Гагаузия: Стояногло принесет присягу в администрации президента/Первое заседание НСГ — 18 декабря",
-      "url": "https://newsmaker.md/ru/video-gagauziya-stoyanoglo-prineset-prisyagu-v-administraczii-prezidentapervoe-zasedanie-nsg-18-dekabrya",
-      "date": "Tue, 15 Dec 2026 17:46:46 +0000",
-      "summary": "Что происходит в Гагаузии, с какими проблемами сталкиваются жители автономии, и какие решения предлагают местные и центральные власти? NewsMaker рассказывает о главных событиях в автономии: Когда Стояногло принесет присягу и войдет в состав правительства? Новый башкан Гагаузии Александр Стояногло во",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "e50604ee5bc74241"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Срок полномочий ЦИК истек. Санду оставила Караман членом следующего состава комиссии",
-      "url": "https://newsmaker.md/ru/srok-polnomochii-czik-istek-sandu-ostavila-karaman-chlenom-sleduyushego-sostava-komissii",
-      "date": "Tue, 15 Dec 2026 17:02:13 +0000",
-      "summary": "Анжелика Караман, возглавлявшая Центральную избирательную комиссию (ЦИК) в течение последних пяти лет, продолжит свою работу в комиссии. Президент Майя Санду подписала указ о ее назначении членом ЦИК на новый срок во вторник, 15 декабря. Президентский указ вступил в силу со дня подписания. В послани",
+      "title": "[NewsMaker] Санду предоставила гражданство Молдовы режиссеру Звягинцеву. Теперь на премию «Оскар» претендуют фильмы двух граждан РМ",
+      "url": "https://newsmaker.md/ru/sandu-predostavila-grajdanstvo-moldovy-rejisseru-zvyaginczevu-teper-na-premiyu-oskar-pretenduyut-filmy-dvuh-grajdan-rm",
+      "date": "Wed, 16 Dec 2026 14:15:55 +0000",
+      "summary": "Президент Майя Санду предоставила гражданство Молдовы российскому режиссеру Андрею Звягинцеву и&#160;его экс-супруге Анне Матвеева. Как заявила Санду, Звягинцев в&#160;своих фильмах говорит правду о&#160;России, и&#160;гражданство Молдовы поможет ему и&#160;дальше свободно творить. Санду 16&#160;дек",
       "entities": [
         "Maia Sandu"
       ],
@@ -48,40 +49,40 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "a2250e6bc08e78f0"
+      "uid": "4eef848fcafcbd7c"
     },
     {
       "source": "MD Press",
-      "title": "[RISE Moldova] Fact-checking: „Exproprierea” Gazprom. Ce ascunde, de fapt, reforma Moldovagaz",
-      "url": "https://www.rise.md/fact-checking-exproprierea-gazprom-ce-ascunde-de-fapt-reforma-moldovagaz/",
-      "date": "Tue, 15 Dec 2026 14:29:58 +0000",
-      "summary": "Planul de reorganizare internă a grupului Moldovagaz &#8211; aprobat chiar de conducerea companiei la finalul lunii noiembrie 2026 [&#8230;]\nThe post Fact-checking: „Exproprierea” Gazprom. Ce ascunde, de fapt, reforma Moldovagaz  appeared first on Rise Moldova.",
+      "title": "[NewsMaker] Стояногло о присутствии посла России на его инаугурации: «Здесь нет ничего особенного»",
+      "url": "https://newsmaker.md/ru/stoyanoglo-o-prisutstvii-posla-rossii-na-ego-inauguraczii-zdes-net-nichego-osobennogo",
+      "date": "Wed, 16 Dec 2026 12:24:26 +0000",
+      "summary": "Башкан Гагаузии Александр Стояногло не видит ничего особенного в том, что на его вступление в должность в Комрате пригласили, помимо представителей дипмиссий других стран, и посла России Олега Озерова. Тем не менее Стояногло не разделяет мнение российских представителей о том, что в Молдове нарушают",
       "entities": [
-        "Energie / Gazprom / Moldovagaz"
+        "Alexandr Stoianoglo"
       ],
-      "tags": [
-        "leak"
-      ],
-      "score": 7.6,
+      "tags": [],
+      "score": 7.9,
       "meta": {
-        "outlet": "RISE Moldova"
+        "outlet": "NewsMaker"
       },
-      "uid": "2e11529a4ea3382f"
+      "uid": "b744b59e6d53ff7e"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      14
+      17
     ],
     [
       "Alexandr Stoianoglo",
-      12
+      14
     ],
     [
       "Energie / Gazprom / Moldovagaz",
       4
     ]
   ],
-  "errors": []
+  "errors": [
+    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
+  ]
 }
