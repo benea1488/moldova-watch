@@ -610,13 +610,10 @@
 "5799d5dd25950a12": "2026-12-16",
 "4eef848fcafcbd7c": "2026-12-16",
 "dace42cf113eb87d": "2026-12-16",
-"b744b59e6d53ff7e": "2026-12-16"
+"b744b59e6d53ff7e": "2026-12-16",
+"3daa82bcc5250c2d": "2026-12-17"
 },
 "entity_log": [
-[
-"2026-11-17",
-"Sheriff (Tiraspol)"
-],
 [
 "2026-11-18",
 "Vladimir Plahotniuc"
@@ -911,6 +908,10 @@
 ],
 [
 "2026-12-16",
+"Alexandr Stoianoglo"
+],
+[
+"2026-12-17",
 "Alexandr Stoianoglo"
 ]
 ]
