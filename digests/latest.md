@@ -1,6 +1,6 @@
-# Moldova Watch — 2026-12-17
+# Moldova Watch — 2026-12-18
 
-*1 semnale noi din 1 surse.*
+*3 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
@@ -10,21 +10,25 @@
 
 ## ⭐ Priority
 
-- [[NewsMaker] «У нас общее будущее». Стояногло объявил, что сложит депутатский мандат, и призвал к сотрудничеству Кишинева и Комрата](https://newsmaker.md/ru/u-nas-obshee-budushee-stoyanoglo-obyavil-chto-slojit-deputatskii-mandat-i-prizval-k-sotrudnichestvu-kishineva-i-komrata) (Thu, 17 De) — Alexandr Stoianoglo **[7.9]**
+- [[Ziarul de Garda] 36 de ani de la înființarea Poliției Naționale: mesajul șefului IGP și decretul Maiei Sandu privind instituirea Zilei Ofițerului de Investigație](https://www.zdg.md/stiri/stiri-sociale/36-de-ani-de-la-infiintarea-politiei-nationale-mesajul-sefului-igp-si-decretul-maiei-sandu-privind-instituirea-zilei-ofiterului-de-investigatie/) (Fri, 18 De) — Maia Sandu **[7.9]**
+- [[NewsMaker] (ТРАНСЛЯЦИЯ). В Комрате 18 декабря прохрдит учредительное заседание Народного собрания Гагаузии VIII созыва](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) (Fri, 18 De) — Alexandr Stoianoglo **[7.9]**
+- [[NewsMaker] Тофан поддерживает лишение гражданства лиц из Приднестровья, «которые саботируют существование Молдовы». Что он сказал о Нягу](https://newsmaker.md/ru/tofan-podderjivaet-lishenie-grajdanstva-licz-iz-pridnestrovya-kotorye-sabotiruyut-sushestvovanie-moldovy-chto-on-skazal-o-nyagu) (Fri, 18 De) — Maia Sandu **[7.9]**
 
 ## 👤 Pe entitate
 
+### Maia Sandu (2)
+- [[Ziarul de Garda] 36 de ani de la înființarea Poliției Naționale: mesajul șefului IGP și decretul Maiei Sandu privind instituirea Zilei Ofițerului de Investigație](https://www.zdg.md/stiri/stiri-sociale/36-de-ani-de-la-infiintarea-politiei-nationale-mesajul-sefului-igp-si-decretul-maiei-sandu-privind-instituirea-zilei-ofiterului-de-investigatie/) (Fri, 18 De) — Maia Sandu
+- [[NewsMaker] Тофан поддерживает лишение гражданства лиц из Приднестровья, «которые саботируют существование Молдовы». Что он сказал о Нягу](https://newsmaker.md/ru/tofan-podderjivaet-lishenie-grajdanstva-licz-iz-pridnestrovya-kotorye-sabotiruyut-sushestvovanie-moldovy-chto-on-skazal-o-nyagu) (Fri, 18 De) — Maia Sandu
+
 ### Alexandr Stoianoglo (1)
-- [[NewsMaker] «У нас общее будущее». Стояногло объявил, что сложит депутатский мандат, и призвал к сотрудничеству Кишинева и Комрата](https://newsmaker.md/ru/u-nas-obshee-budushee-stoyanoglo-obyavil-chto-slojit-deputatskii-mandat-i-prizval-k-sotrudnichestvu-kishineva-i-komrata) (Thu, 17 De) — Alexandr Stoianoglo
+- [[NewsMaker] (ТРАНСЛЯЦИЯ). В Комрате 18 декабря прохрдит учредительное заседание Народного собрания Гагаузии VIII созыва](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) (Fri, 18 De) — Alexandr Stoianoglo
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (1)
-- [[NewsMaker] «У нас общее будущее». Стояногло объявил, что сложит депутатский мандат, и призвал к сотрудничеству Кишинева и Комрата](https://newsmaker.md/ru/u-nas-obshee-budushee-stoyanoglo-obyavil-chto-slojit-deputatskii-mandat-i-prizval-k-sotrudnichestvu-kishineva-i-komrata) (Thu, 17 De) — Alexandr Stoianoglo
-
-## ⚠️ Erori la fetch
-
-- GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))
+### MD Press (3)
+- [[Ziarul de Garda] 36 de ani de la înființarea Poliției Naționale: mesajul șefului IGP și decretul Maiei Sandu privind instituirea Zilei Ofițerului de Investigație](https://www.zdg.md/stiri/stiri-sociale/36-de-ani-de-la-infiintarea-politiei-nationale-mesajul-sefului-igp-si-decretul-maiei-sandu-privind-instituirea-zilei-ofiterului-de-investigatie/) (Fri, 18 De) — Maia Sandu
+- [[NewsMaker] (ТРАНСЛЯЦИЯ). В Комрате 18 декабря прохрдит учредительное заседание Народного собрания Гагаузии VIII созыва](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) (Fri, 18 De) — Alexandr Stoianoglo
+- [[NewsMaker] Тофан поддерживает лишение гражданства лиц из Приднестровья, «которые саботируют существование Молдовы». Что он сказал о Нягу](https://newsmaker.md/ru/tofan-podderjivaet-lishenie-grajdanstva-licz-iz-pridnestrovya-kotorye-sabotiruyut-sushestvovanie-moldovy-chto-on-skazal-o-nyagu) (Fri, 18 De) — Maia Sandu
 
 ---
-_Generat automat de moldova-watch la 2026-12-17T13:36:03.328178+00:00._
+_Generat automat de moldova-watch la 2026-12-18T13:08:26.577845+00:00._
