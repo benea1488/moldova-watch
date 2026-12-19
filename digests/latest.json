@@ -1,13 +1,79 @@
 {
-  "generated": "2026-12-18T13:08:26.578312+00:00",
-  "count": 3,
+  "generated": "2026-12-19T12:38:30.141340+00:00",
+  "count": 7,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] 36 de ani de la înființarea Poliției Naționale: mesajul șefului IGP și decretul Maiei Sandu privind instituirea Zilei Ofițerului de Investigație",
-      "url": "https://www.zdg.md/stiri/stiri-sociale/36-de-ani-de-la-infiintarea-politiei-nationale-mesajul-sefului-igp-si-decretul-maiei-sandu-privind-instituirea-zilei-ofiterului-de-investigatie/",
-      "date": "Fri, 18 Dec 2026 11:30:51 +0000",
-      "summary": "Poliția Națională marchează vineri, 18 decembrie, 36 de ani de la înființare. Cu acest prilej, șeful Inspectoratului General al Poliției (IGP), Viorel Cernăuțeanu, a transmis un mesaj de felicitare celor peste opt mii de polițiști din R. Moldova. Totodată, președinta Maia Sandu a semnat decretul pri",
+      "title": "[Ziarul de Garda] VIDEO/ Serviciul militar rămâne obligatoriu | Reforma întreprinderilor de stat | Percheziții într-un dosar de spălare a peste 100 de milioane de lei | Cazul preotului Andrei Caramalău | Stoianoglo, învestit în funcția de membru al Guvernului | SĂPTĂMÂNA DE GARDĂ",
+      "url": "https://www.zdg.md/video/video-serviciul-militar-ramane-obligatoriu-reforma-intreprinderilor-de-stat-perchezitii-intr-un-dosar-de-spalare-a-peste-100-de-milioane-de-lei-cazul-preotului-andrei-caramalau-stoianoglo-in/",
+      "date": "Sat, 19 Dec 2026 07:00:00 +0000",
+      "summary": "Serviciul militar rămâne obligatoriu în R. Moldova. Care sunt argumentele, vă spunem în această ediție a Săptămânii de Gardă. Vorbim și despre reforma companiilor de stat propusă de Guvern și vă spunem cine îl va înlocui pe pretinsul lider al regiunii transnistrene, Vadim Krasnoselski, în urma așa-n",
+      "entities": [
+        "Alexandr Stoianoglo",
+        "Vadim Krasnoselsky"
+      ],
+      "tags": [],
+      "score": 11.1,
+      "meta": {
+        "outlet": "Ziarul de Garda"
+      },
+      "uid": "15d046e1fc798451"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] (ВИДЕО) Тофан начинает резать, Санду бьет по паспорту, Тирасполь загоняют в угол? / «Разборка»",
+      "url": "https://newsmaker.md/ru/video-tofan-nachinaet-rezat-sandu-bet-po-pasportu-tiraspol-zagonyayut-v-ugol-razborka",
+      "date": "Sat, 19 Dec 2026 08:00:00 +0000",
+      "summary": "Тофан лично берется за армию, пускает с молотка госактивы и избавляется от тысячи чиновничьих должностей. Стояногло наконец-то попал в правительство – и на него, кажется, большие надежды. А в Приднестровье все более безнадежно: сразу после выборов регион вернулся к чрезвычайному положению, а Кишинев",
+      "entities": [
+        "Maia Sandu",
+        "Alexandr Stoianoglo"
+      ],
+      "tags": [],
+      "score": 10.3,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "c730a672e1555cfd"
+    },
+    {
+      "source": "MD Press",
+      "title": "[Ziarul de Garda] Cine va conduce Adunarea Populară a Găgăuziei: noul președinte a fost amendat anterior pentru corupție electorală, dar instanța i-a anulat contravenția",
+      "url": "https://www.zdg.md/stiri/politic/cine-va-conduce-adunarea-populara-a-gagauziei-noul-presedinte-a-fost-amendat-anterior-pentru-coruptie-electorala-dar-instanta-i-a-anulat-contraventia/",
+      "date": "Sat, 19 Dec 2026 08:35:33 +0000",
+      "summary": "Dmitri Chiseev a fost ales vineri, 18 decembrie, în funcția de președinte al Adunării Populare a a Găgăuziei. La ședința constitutivă a noii legislaturi, acesta a fost susținut de 19 deputați, conform Nokta. Chiseev este unul dintre inițiatorii platformei „111”, asociată cu gruparea lui Ilan Șor. El",
+      "entities": [
+        "Ilan Shor"
+      ],
+      "tags": [],
+      "score": 9.5,
+      "meta": {
+        "outlet": "Ziarul de Garda"
+      },
+      "uid": "f2797c10456923a1"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] Додон поздравил новое руководство НСГ: «Главное — объединить усилия и сосредоточиться на решении проблем автономии»",
+      "url": "https://newsmaker.md/ru/dodon-pozdravil-novoe-rukovodstvo-nsg-glavnoe-obedinit-usiliya-i-sosredotochitsya-na-reshenii-problem-avtonomii",
+      "date": "Sat, 19 Dec 2026 08:01:00 +0000",
+      "summary": "Депутат и лидер Партии социалистов (ПСРМ) Игорь Додон поздравил Дмитрия Кисеева с избранием председателем Народного собрания Гагаузии (НСГ), а своего однопартийца Ивана Димитрогло — с избранием заместителем председателя НСГ. По словам Додона, сейчас необходимо объединить усилия и сосредоточиться на ",
+      "entities": [
+        "Igor Dodon"
+      ],
+      "tags": [],
+      "score": 8.7,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "ff3fa3bf93aa49e3"
+    },
+    {
+      "source": "MD Press",
+      "title": "[Ziarul de Garda] Noul Mitropolit al Basarabiei, prima întrevedere cu șefa statului: chestiunile patrimoniale nu ar trebui să devină prilej de tulburare în comunități",
+      "url": "https://www.zdg.md/stiri/noul-mitropolit-al-basarabiei-prima-intrevedere-cu-sefa-statului/",
+      "date": "Fri, 18 Dec 2026 18:15:00 +0000",
+      "summary": "Înaltpreasfințitul Părinte Antonie, Arhiepiscopul Chișinăului, Mitropolitul Basarabiei și Exarhul Plaiurilor, a avut astăzi, 18 decembrie, prima sa întrevedere cu Maia Sandu, președinta R. Moldova. Potrivit unui comunicat al Mitropoliei Basarabiei, discuțiile au vizat contribuția Bisericii la pacea ",
       "entities": [
         "Maia Sandu"
       ],
@@ -16,30 +82,14 @@
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "b0df9573e0b1a90a"
+      "uid": "e0e905c16597bfe4"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] (ТРАНСЛЯЦИЯ). В Комрате 18 декабря прохрдит учредительное заседание Народного собрания Гагаузии VIII созыва",
-      "url": "https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya",
-      "date": "Fri, 18 Dec 2026 09:00:00 +0000",
-      "summary": "Сегодня, 18 декабря, в Комрате пройдет учредительное заседание Народного собрания Гагаузии (НСГ) VIII созыва, созванное постановлением башкана Александра Стояногло. Начало — в 11:00. В торжественной части избранные депутаты примут присягу. Постановление о созыве первого заседания нового созыва подпи",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "c5db6f55f13db4ed"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] Тофан поддерживает лишение гражданства лиц из Приднестровья, «которые саботируют существование Молдовы». Что он сказал о Нягу",
-      "url": "https://newsmaker.md/ru/tofan-podderjivaet-lishenie-grajdanstva-licz-iz-pridnestrovya-kotorye-sabotiruyut-sushestvovanie-moldovy-chto-on-skazal-o-nyagu",
-      "date": "Fri, 18 Dec 2026 06:34:03 +0000",
-      "summary": "Премьер-министр Василе Тофан поддерживает решения президента Майи Санду о лишении гражданства Республики Молдова ряда лиц из приднестровского региона. По его мнению, государство имеет «полное право защищаться». Однако на вопрос о том, следует ли лишить гражданства и нового фактического лидера Тирасп",
+      "title": "[NewsMaker] В Молдове появится новый профессиональный праздник. Санду подписала указ",
+      "url": "https://newsmaker.md/ru/v-moldove-poyavitsya-novyi-professionalnyi-prazdnik-sandu-podpisala-ukaz",
+      "date": "Fri, 18 Dec 2026 18:18:05 +0000",
+      "summary": "В Молдове ежегодно 29 марта будут отмечать День офицера по расследованиям. Президент Майя Санду 18 декабря подписала указ об учреждении нового профессионального праздника в знак признания труда сотрудников, которые выявляют и документируют преступления. Как сообщили в администрации президента, в пос",
       "entities": [
         "Maia Sandu"
       ],
@@ -48,17 +98,41 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "58de781ab00d9cd8"
+      "uid": "2040f89e78aae416"
+    },
+    {
+      "source": "OpenSanctions",
+      "title": "Tammy Sandhu [Person]",
+      "url": "https://www.opensanctions.org/entities/Q140315999/",
+      "date": "2026-12-18T16:00:30",
+      "summary": "Datasets: Wikidata;Wikidata Politically Exposed Persons",
+      "entities": [],
+      "tags": [],
+      "score": 6.0,
+      "meta": {
+        "datasets": [
+          "Wikidata",
+          "Wikidata Politically Exposed Persons"
+        ],
+        "query": [
+          "Maia Sandu"
+        ]
+      },
+      "uid": "11285ec622ab931a"
     }
   ],
   "momentum": [
     [
       "Alexandr Stoianoglo",
-      15
+      17
     ],
     [
       "Maia Sandu",
-      14
+      17
+    ],
+    [
+      "Igor Dodon",
+      3
     ],
     [
       "Energie / Gazprom / Moldovagaz",
