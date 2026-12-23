@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-22T14:28:56.008958+00:00",
-  "count": 3,
+  "generated": "2026-12-23T14:09:41.298704+00:00",
+  "count": 4,
   "items": [
     {
       "source": "MD Press",
-      "title": "[NewsMaker] Додон и Гречаная участвуют в конференции СНГ в Москве",
-      "url": "https://newsmaker.md/ru/dodon-i-grechanaya-uchastvuyut-v-konferenczii-parlamentariev-stran-sng-v-moskve",
-      "date": "Tue, 22 Dec 2026 14:03:06 +0000",
-      "summary": "Руководство Партии социалистов (ПСРМ) принимает участие в Москве в конференции парламентских делегаций стран СНГ. Как сообщил лидер ПСРМ, депутат Игорь Додон, социалисты участвуют в конференции по приглашению председателя Комитета Государственной Думы России по делам СНГ Леонида Калашникова. От Парт",
+      "title": "[NewsMaker] «Додон пытается придать важность отношениям с Россией, особенно после провала в Гагаузии». Гросу об участии ПСРМ в конференции СНГ в Москве",
+      "url": "https://newsmaker.md/ru/dodon-pytaetsya-pridat-vajnost-otnosheniyam-s-rossiei-osobenno-posle-provala-v-gagauzii-grosu-ob-uchastii-psrm-v-konferenczii-sng-v-moskve",
+      "date": "Wed, 23 Dec 2026 13:02:06 +0000",
+      "summary": "Спикер парламента Игорь Гросу, комментируя участие депутатов Партии социалистов Игоря Додона и Зинаиды Гречаной в конференции СНГ в Москве, заявил, что Молдова точно выйдет из Содружества. Гросу посоветовал Додону принимать решения в интересах страны, а «не слушать все, что говорит Лубянка». «Я&#160",
       "entities": [
         "Igor Dodon"
       ],
@@ -16,39 +16,55 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "b7d49d9918f622b0"
+      "uid": "6a26867374b2d156"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Панин и Mia Boyka в стоп-листе в Молдове/ В Кишиневе скользят машины/ Санду повысила главу полиции",
-      "url": "https://newsmaker.md/ru/video-panin-i-mia-boyka-v-stop-liste-v-moldove-v-kishineve-skolzyat-mashiny-sandu-povysila-glavu-policzii",
-      "date": "Tue, 22 Dec 2026 13:47:55 +0000",
-      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker!Темы выпуска:— Панин, NAVAI и Mia Boyka в списке нерекомендованных в Молдове артистов— Мазут или туман? Чебан связал скользкие дороги с работой Termoelectrica— Майя Санду присвоила главе столичной полиции звание квестора— Международная контраб",
+      "title": "[Ziarul de Garda] A 32-a aniversare a formării Găgăuziei. Stoianoglo: „Nu am fost niciodată nevoit să aleg între dragostea mea pentru Găgăuzia și dragostea mea pentru Moldova”",
+      "url": "https://www.zdg.md/stiri/32-a-aniversare-a-formarii-gagauziei-stoianoglo-nu-am-fost-niciodata-nevoit-sa-aleg-intre-dragostea-mea-pentru-gagauzia-si-dragostea-mea-pentru-moldova/",
+      "date": "Wed, 23 Dec 2026 13:17:02 +0000",
+      "summary": "Pe 23 decembrie 2026 a fost marcată a 32-a aniversare a formării Găgăuziei. Cu acest prilej, la Comrat a avut loc o ședință în cadrul căreia noul bașcan Alexandr Stoianoglo a ținut un discurs. La eveniment a fost prezent și Ambasadorul agreat al Federației Ruse în R. Moldova, Oleg Ozerov. Guvernator",
       "entities": [
-        "Maia Sandu"
+        "Alexandr Stoianoglo"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "Ziarul de Garda"
+      },
+      "uid": "946e32c1f416cbf6"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] (ВИДЕО) Стояногло переиграли. Кто дергает за нити в Гагаузии? #рилток",
+      "url": "https://newsmaker.md/ru/video-stoyanoglo-pereigrali-kto-dergaet-za-niti-v-gagauzii-riltok",
+      "date": "Wed, 23 Dec 2026 13:26:42 +0000",
+      "summary": "Победа Александра Стояногло на выборах башкана Гагаузии дала надежду на перезагрузку отношений Кишинева и Комрата. Но новая политическая раскладка в автономии оказалась гораздо сложнее, чем ожидалось. Действительно ли Гагаузия перевернула страницу с Иланом Шором, кто теперь будет определять политику",
+      "entities": [
+        "Alexandr Stoianoglo"
       ],
       "tags": [],
       "score": 7.9,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "1bd69b3b122ea446"
+      "uid": "a54148f9ccaa8d7c"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] Стоит ли ждать лишения гражданства Молдовы и других силовиков Приднестровья? Санду: «Как можно быть гражданином государства, которое ты не признаешь»",
-      "url": "https://newsmaker.md/ru/pokazat-predannost-moskve-i-podumat-o-svoei-sudbe-sandu-o-politikah-kritikuyushih-lishenie-grajdanstva-moldovy-40-silovikov-v-pridnestrove",
-      "date": "Tue, 22 Dec 2026 12:27:11 +0000",
-      "summary": "Президент Майя Санду рассказала, что перед тем как она примет решение о лишении гражданства Молдовы, СИБ и другие учреждения устанавливают, какие люди наиболее опасны, после чего соответствующие учреждения выносят предложения по ним. Так Санду в эфире TVR Moldova прокомментировала недавнее лишение г",
-      "entities": [
-        "Maia Sandu"
+      "title": "[RISE Moldova] Yandex Go Moldova, obligat să renunțe la controlul rusesc",
+      "url": "https://www.rise.md/yandex-go-moldova-obligat-sa-renunte-la-controlul-rusesc/",
+      "date": "Tue, 22 Dec 2026 14:43:09 +0000",
+      "summary": "Consiliul pentru examinarea investițiilor de importanță pentru securitatea statului (CEIISS) a decis că firma din Republica Moldova care [&#8230;]\nThe post Yandex Go Moldova, obligat să renunțe la controlul rusesc appeared first on Rise Moldova.",
+      "entities": [],
+      "tags": [
+        "leak"
       ],
-      "tags": [],
-      "score": 7.9,
+      "score": 6.0,
       "meta": {
-        "outlet": "NewsMaker"
+        "outlet": "RISE Moldova"
       },
-      "uid": "78cfa33fddcf580f"
+      "uid": "e5c99aa86f194e26"
     }
   ],
   "momentum": [
@@ -58,15 +74,11 @@
     ],
     [
       "Alexandr Stoianoglo",
-      15
+      16
     ],
     [
       "Igor Dodon",
-      4
-    ],
-    [
-      "Ilan Shor",
-      3
+      5
     ],
     [
       "Energie / Gazprom / Moldovagaz",
