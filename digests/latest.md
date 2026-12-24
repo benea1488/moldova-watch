@@ -1,41 +1,35 @@
-# Moldova Watch — 2026-12-23
+# Moldova Watch — 2026-12-24
 
-*4 semnale noi din 1 surse.*
+*3 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
-- **Maia Sandu** — 20 aparitii
-- **Alexandr Stoianoglo** — 16 aparitii
-- **Igor Dodon** — 5 aparitii
+- **Maia Sandu** — 22 aparitii
+- **Alexandr Stoianoglo** — 15 aparitii
+- **Igor Dodon** — 4 aparitii
 - **Energie / Gazprom / Moldovagaz** — 3 aparitii
 
 ## ⭐ Priority
 
-- [[NewsMaker] «Додон пытается придать важность отношениям с Россией, особенно после провала в Гагаузии». Гросу об участии ПСРМ в конференции СНГ в Москве](https://newsmaker.md/ru/dodon-pytaetsya-pridat-vajnost-otnosheniyam-s-rossiei-osobenno-posle-provala-v-gagauzii-grosu-ob-uchastii-psrm-v-konferenczii-sng-v-moskve) (Wed, 23 De) — Igor Dodon **[8.7]**
-- [[Ziarul de Garda] A 32-a aniversare a formării Găgăuziei. Stoianoglo: „Nu am fost niciodată nevoit să aleg între dragostea mea pentru Găgăuzia și dragostea mea pentru Moldova”](https://www.zdg.md/stiri/32-a-aniversare-a-formarii-gagauziei-stoianoglo-nu-am-fost-niciodata-nevoit-sa-aleg-intre-dragostea-mea-pentru-gagauzia-si-dragostea-mea-pentru-moldova/) (Wed, 23 De) — Alexandr Stoianoglo **[7.9]**
-- [[NewsMaker] (ВИДЕО) Стояногло переиграли. Кто дергает за нити в Гагаузии? #рилток](https://newsmaker.md/ru/video-stoyanoglo-pereigrali-kto-dergaet-za-niti-v-gagauzii-riltok) (Wed, 23 De) — Alexandr Stoianoglo **[7.9]**
-- [[RISE Moldova] Yandex Go Moldova, obligat să renunțe la controlul rusesc](https://www.rise.md/yandex-go-moldova-obligat-sa-renunte-la-controlul-rusesc/) (Tue, 22 De) `leak` **[6.0]**
+- [[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) (Thu, 24 De) — Vladimir Plahotniuc `leak` **[11.0]**
+- [[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”](https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/) (Thu, 24 De) — Maia Sandu **[7.9]**
+- [[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины](https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy) (Thu, 24 De) — Maia Sandu **[7.9]**
 
 ## 👤 Pe entitate
 
-### Alexandr Stoianoglo (2)
-- [[Ziarul de Garda] A 32-a aniversare a formării Găgăuziei. Stoianoglo: „Nu am fost niciodată nevoit să aleg între dragostea mea pentru Găgăuzia și dragostea mea pentru Moldova”](https://www.zdg.md/stiri/32-a-aniversare-a-formarii-gagauziei-stoianoglo-nu-am-fost-niciodata-nevoit-sa-aleg-intre-dragostea-mea-pentru-gagauzia-si-dragostea-mea-pentru-moldova/) (Wed, 23 De) — Alexandr Stoianoglo
-- [[NewsMaker] (ВИДЕО) Стояногло переиграли. Кто дергает за нити в Гагаузии? #рилток](https://newsmaker.md/ru/video-stoyanoglo-pereigrali-kto-dergaet-za-niti-v-gagauzii-riltok) (Wed, 23 De) — Alexandr Stoianoglo
+### Maia Sandu (2)
+- [[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”](https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/) (Thu, 24 De) — Maia Sandu
+- [[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины](https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy) (Thu, 24 De) — Maia Sandu
 
-### Igor Dodon (1)
-- [[NewsMaker] «Додон пытается придать важность отношениям с Россией, особенно после провала в Гагаузии». Гросу об участии ПСРМ в конференции СНГ в Москве](https://newsmaker.md/ru/dodon-pytaetsya-pridat-vajnost-otnosheniyam-s-rossiei-osobenno-posle-provala-v-gagauzii-grosu-ob-uchastii-psrm-v-konferenczii-sng-v-moskve) (Wed, 23 De) — Igor Dodon
+### Vladimir Plahotniuc (1)
+- [[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) (Thu, 24 De) — Vladimir Plahotniuc `leak`
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (4)
-- [[NewsMaker] «Додон пытается придать важность отношениям с Россией, особенно после провала в Гагаузии». Гросу об участии ПСРМ в конференции СНГ в Москве](https://newsmaker.md/ru/dodon-pytaetsya-pridat-vajnost-otnosheniyam-s-rossiei-osobenno-posle-provala-v-gagauzii-grosu-ob-uchastii-psrm-v-konferenczii-sng-v-moskve) (Wed, 23 De) — Igor Dodon
-- [[Ziarul de Garda] A 32-a aniversare a formării Găgăuziei. Stoianoglo: „Nu am fost niciodată nevoit să aleg între dragostea mea pentru Găgăuzia și dragostea mea pentru Moldova”](https://www.zdg.md/stiri/32-a-aniversare-a-formarii-gagauziei-stoianoglo-nu-am-fost-niciodata-nevoit-sa-aleg-intre-dragostea-mea-pentru-gagauzia-si-dragostea-mea-pentru-moldova/) (Wed, 23 De) — Alexandr Stoianoglo
-- [[NewsMaker] (ВИДЕО) Стояногло переиграли. Кто дергает за нити в Гагаузии? #рилток](https://newsmaker.md/ru/video-stoyanoglo-pereigrali-kto-dergaet-za-niti-v-gagauzii-riltok) (Wed, 23 De) — Alexandr Stoianoglo
-- [[RISE Moldova] Yandex Go Moldova, obligat să renunțe la controlul rusesc](https://www.rise.md/yandex-go-moldova-obligat-sa-renunte-la-controlul-rusesc/) (Tue, 22 De) `leak`
-
-## ⚠️ Erori la fetch
-
-- GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))
+### MD Press (3)
+- [[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) (Thu, 24 De) — Vladimir Plahotniuc `leak`
+- [[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”](https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/) (Thu, 24 De) — Maia Sandu
+- [[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины](https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy) (Thu, 24 De) — Maia Sandu
 
 ---
-_Generat automat de moldova-watch la 2026-12-23T14:09:41.298414+00:00._
+_Generat automat de moldova-watch la 2026-12-24T14:12:27.267990+00:00._

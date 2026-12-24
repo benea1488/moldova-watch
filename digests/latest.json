@@ -1,91 +1,75 @@
 {
-  "generated": "2026-12-23T14:09:41.298704+00:00",
-  "count": 4,
+  "generated": "2026-12-24T14:12:27.268390+00:00",
+  "count": 3,
   "items": [
     {
       "source": "MD Press",
-      "title": "[NewsMaker] «Додон пытается придать важность отношениям с Россией, особенно после провала в Гагаузии». Гросу об участии ПСРМ в конференции СНГ в Москве",
-      "url": "https://newsmaker.md/ru/dodon-pytaetsya-pridat-vajnost-otnosheniyam-s-rossiei-osobenno-posle-provala-v-gagauzii-grosu-ob-uchastii-psrm-v-konferenczii-sng-v-moskve",
-      "date": "Wed, 23 Dec 2026 13:02:06 +0000",
-      "summary": "Спикер парламента Игорь Гросу, комментируя участие депутатов Партии социалистов Игоря Додона и Зинаиды Гречаной в конференции СНГ в Москве, заявил, что Молдова точно выйдет из Содружества. Гросу посоветовал Додону принимать решения в интересах страны, а «не слушать все, что говорит Лубянка». «Я&#160",
+      "title": "[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc",
+      "url": "https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/",
+      "date": "Thu, 24 Dec 2026 07:50:10 +0000",
+      "summary": "Pe 14 decembrie, Serviciul Fiscal de Stat a blocat preluarea de către firma Leu Rapid SRL a așa-numitului [&#8230;]\nThe post Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc appeared first on Rise Moldova.",
       "entities": [
-        "Igor Dodon"
+        "Vladimir Plahotniuc"
       ],
-      "tags": [],
-      "score": 8.7,
+      "tags": [
+        "leak"
+      ],
+      "score": 11.0,
       "meta": {
-        "outlet": "NewsMaker"
+        "outlet": "RISE Moldova"
       },
-      "uid": "6a26867374b2d156"
+      "uid": "81064714705d4794"
     },
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] A 32-a aniversare a formării Găgăuziei. Stoianoglo: „Nu am fost niciodată nevoit să aleg între dragostea mea pentru Găgăuzia și dragostea mea pentru Moldova”",
-      "url": "https://www.zdg.md/stiri/32-a-aniversare-a-formarii-gagauziei-stoianoglo-nu-am-fost-niciodata-nevoit-sa-aleg-intre-dragostea-mea-pentru-gagauzia-si-dragostea-mea-pentru-moldova/",
-      "date": "Wed, 23 Dec 2026 13:17:02 +0000",
-      "summary": "Pe 23 decembrie 2026 a fost marcată a 32-a aniversare a formării Găgăuziei. Cu acest prilej, la Comrat a avut loc o ședință în cadrul căreia noul bașcan Alexandr Stoianoglo a ținut un discurs. La eveniment a fost prezent și Ambasadorul agreat al Federației Ruse în R. Moldova, Oleg Ozerov. Guvernator",
+      "title": "[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”",
+      "url": "https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/",
+      "date": "Thu, 24 Dec 2026 11:20:55 +0000",
+      "summary": "Președinta Maia Sandu a îndemnat moldovenii, care pot, înainte de Crăciun, să doneze pentru ca „oamenii din Ucraina să aibă lumină și căldură în această iarnă”. „Cu doar câteva ore înainte de armistițiul de Crăciun, Rusia a atacat din nou cu rachete și drone orașe din Ucraina. Printre cei uciși sunt",
       "entities": [
-        "Alexandr Stoianoglo"
+        "Maia Sandu"
       ],
       "tags": [],
       "score": 7.9,
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "946e32c1f416cbf6"
+      "uid": "6824a34de6f9a70d"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Стояногло переиграли. Кто дергает за нити в Гагаузии? #рилток",
-      "url": "https://newsmaker.md/ru/video-stoyanoglo-pereigrali-kto-dergaet-za-niti-v-gagauzii-riltok",
-      "date": "Wed, 23 Dec 2026 13:26:42 +0000",
-      "summary": "Победа Александра Стояногло на выборах башкана Гагаузии дала надежду на перезагрузку отношений Кишинева и Комрата. Но новая политическая раскладка в автономии оказалась гораздо сложнее, чем ожидалось. Действительно ли Гагаузия перевернула страницу с Иланом Шором, кто теперь будет определять политику",
+      "title": "[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины",
+      "url": "https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy",
+      "date": "Thu, 24 Dec 2026 09:48:30 +0000",
+      "summary": "Президент Молдовы Майя Санду 24 декабря выступила с предпраздничным обращением, в котором призвала всех, кто имеет такую возможность, помочь жителям Украины, чтобы у них этой зимой были свет и тепло. Глава государства напомнила, что многие украинские семьи встретят праздники в холоде и темноте, и на",
       "entities": [
-        "Alexandr Stoianoglo"
+        "Maia Sandu"
       ],
       "tags": [],
       "score": 7.9,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "a54148f9ccaa8d7c"
-    },
-    {
-      "source": "MD Press",
-      "title": "[RISE Moldova] Yandex Go Moldova, obligat să renunțe la controlul rusesc",
-      "url": "https://www.rise.md/yandex-go-moldova-obligat-sa-renunte-la-controlul-rusesc/",
-      "date": "Tue, 22 Dec 2026 14:43:09 +0000",
-      "summary": "Consiliul pentru examinarea investițiilor de importanță pentru securitatea statului (CEIISS) a decis că firma din Republica Moldova care [&#8230;]\nThe post Yandex Go Moldova, obligat să renunțe la controlul rusesc appeared first on Rise Moldova.",
-      "entities": [],
-      "tags": [
-        "leak"
-      ],
-      "score": 6.0,
-      "meta": {
-        "outlet": "RISE Moldova"
-      },
-      "uid": "e5c99aa86f194e26"
+      "uid": "852f26a91c0b7502"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      20
+      22
     ],
     [
       "Alexandr Stoianoglo",
-      16
+      15
     ],
     [
       "Igor Dodon",
-      5
+      4
     ],
     [
       "Energie / Gazprom / Moldovagaz",
       3
     ]
   ],
-  "errors": [
-    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
-  ]
+  "errors": []
 }
