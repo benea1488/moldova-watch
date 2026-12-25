@@ -1,35 +1,34 @@
-# Moldova Watch — 2026-12-24
+# Moldova Watch — 2026-12-25
 
 *3 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
 - **Maia Sandu** — 22 aparitii
-- **Alexandr Stoianoglo** — 15 aparitii
-- **Igor Dodon** — 4 aparitii
-- **Energie / Gazprom / Moldovagaz** — 3 aparitii
+- **Alexandr Stoianoglo** — 10 aparitii
+- **Igor Dodon** — 3 aparitii
 
 ## ⭐ Priority
 
-- [[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) (Thu, 24 De) — Vladimir Plahotniuc `leak` **[11.0]**
-- [[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”](https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/) (Thu, 24 De) — Maia Sandu **[7.9]**
-- [[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины](https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy) (Thu, 24 De) — Maia Sandu **[7.9]**
+- [[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat](https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/) (Fri, 25 De) — Vladimir Plahotniuc **[9.5]**
+- [[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю](https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu) (Fri, 25 De) — Maia Sandu **[7.9]**
+- [[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты](https://newsmaker.md/ru/video-10) (Thu, 24 De) — Maia Sandu **[7.9]**
 
 ## 👤 Pe entitate
 
 ### Maia Sandu (2)
-- [[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”](https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/) (Thu, 24 De) — Maia Sandu
-- [[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины](https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy) (Thu, 24 De) — Maia Sandu
+- [[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю](https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu) (Fri, 25 De) — Maia Sandu
+- [[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты](https://newsmaker.md/ru/video-10) (Thu, 24 De) — Maia Sandu
 
 ### Vladimir Plahotniuc (1)
-- [[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) (Thu, 24 De) — Vladimir Plahotniuc `leak`
+- [[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat](https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/) (Fri, 25 De) — Vladimir Plahotniuc
 
 ## 🗂️ Toate, pe sursa
 
 ### MD Press (3)
-- [[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) (Thu, 24 De) — Vladimir Plahotniuc `leak`
-- [[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”](https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/) (Thu, 24 De) — Maia Sandu
-- [[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины](https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy) (Thu, 24 De) — Maia Sandu
+- [[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat](https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/) (Fri, 25 De) — Vladimir Plahotniuc
+- [[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю](https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu) (Fri, 25 De) — Maia Sandu
+- [[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты](https://newsmaker.md/ru/video-10) (Thu, 24 De) — Maia Sandu
 
 ---
-_Generat automat de moldova-watch la 2026-12-24T14:12:27.267990+00:00._
+_Generat automat de moldova-watch la 2026-12-25T14:09:31.716020+00:00._

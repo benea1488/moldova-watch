@@ -1,47 +1,29 @@
 {
-  "generated": "2026-12-24T14:12:27.268390+00:00",
+  "generated": "2026-12-25T14:09:31.716447+00:00",
   "count": 3,
   "items": [
     {
       "source": "MD Press",
-      "title": "[RISE Moldova] Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc",
-      "url": "https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/",
-      "date": "Thu, 24 Dec 2026 07:50:10 +0000",
-      "summary": "Pe 14 decembrie, Serviciul Fiscal de Stat a blocat preluarea de către firma Leu Rapid SRL a așa-numitului [&#8230;]\nThe post Fiscul a blocat o tranzacţie cu implicarea concubinei unei persoane asociate cu Plahotniuc appeared first on Rise Moldova.",
+      "title": "[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat",
+      "url": "https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/",
+      "date": "Fri, 25 Dec 2026 12:45:00 +0000",
+      "summary": "Două dintre dosarele penale în care figurează fostul deputat democrat Vladimir Andronachi, unul dintre apropiații lui Vladimir Plahotniuc din perioada statului capturat, au ajuns pe masa unor magistrați în privința cărora evaluatorii au formulat concluzii negative. Gheorghe Balan, cel care l-a elibe",
       "entities": [
         "Vladimir Plahotniuc"
       ],
-      "tags": [
-        "leak"
-      ],
-      "score": 11.0,
-      "meta": {
-        "outlet": "RISE Moldova"
-      },
-      "uid": "81064714705d4794"
-    },
-    {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] VIDEO/ Șefa statului îndeamnă moldovenii să doneze pentru poporul ucrainean: „Haideți să-i ajutăm. Am donat și eu. Dacă puteți, vă rog să faceți la fel”",
-      "url": "https://www.zdg.md/stiri/stiri-sociale/video-sefa-statului-indeamna-moldovenii-sa-doneze-pentru-poporul-ucrainean-haideti-sa-i-ajutam-am-donat-si-eu-daca-puteti-va-rog-sa-faceti-la-fel/",
-      "date": "Thu, 24 Dec 2026 11:20:55 +0000",
-      "summary": "Președinta Maia Sandu a îndemnat moldovenii, care pot, înainte de Crăciun, să doneze pentru ca „oamenii din Ucraina să aibă lumină și căldură în această iarnă”. „Cu doar câteva ore înainte de armistițiul de Crăciun, Rusia a atacat din nou cu rachete și drone orașe din Ucraina. Printre cei uciși sunt",
-      "entities": [
-        "Maia Sandu"
-      ],
       "tags": [],
-      "score": 7.9,
+      "score": 9.5,
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "6824a34de6f9a70d"
+      "uid": "563ce5579ffc36d1"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] «Им мы обязаны миром у себя дома». Майя Санду призвала жителей Молдовы пожертвовать на свет и тепло для Украины",
-      "url": "https://newsmaker.md/ru/im-my-obyazany-mirom-u-sebya-doma-maiya-sandu-prizvala-jitelei-moldovy-pojertvovat-na-svet-i-teplo-dlya-ukrainy",
-      "date": "Thu, 24 Dec 2026 09:48:30 +0000",
-      "summary": "Президент Молдовы Майя Санду 24 декабря выступила с предпраздничным обращением, в котором призвала всех, кто имеет такую возможность, помочь жителям Украины, чтобы у них этой зимой были свет и тепло. Глава государства напомнила, что многие украинские семьи встретят праздники в холоде и темноте, и на",
+      "title": "[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю",
+      "url": "https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu",
+      "date": "Fri, 25 Dec 2026 11:55:48 +0000",
+      "summary": "Власти Молдовы поздравили граждан с Рождеством по новому стилю. Президент Майя Санду, премьер-министр Василий Тофан и спикер парламента Игорь Гросу пожелали жителям страны мира и радости в кругу близких, а также благополучия в наступающем году, так как «для многих семей в Молдове этот год был непрос",
       "entities": [
         "Maia Sandu"
       ],
@@ -50,7 +32,23 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "852f26a91c0b7502"
+      "uid": "c571820ec182c8a1"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты",
+      "url": "https://newsmaker.md/ru/video-10",
+      "date": "Thu, 24 Dec 2026 15:08:13 +0000",
+      "summary": "Молдова планирует завершить переговоры о вступлении в Европейский союз к началу 2028 года. NewsMaker рассказывает о главных шагах, помощи ЕС и возможных трудностях на этом пути. Санду рассказала, как холод в президентуре убедил Брюссель увеличить помощь Молдове Президент Майя Санду рассказала в инте",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "71f31bc54d673d24"
     }
   ],
   "momentum": [
@@ -60,14 +58,10 @@
     ],
     [
       "Alexandr Stoianoglo",
-      15
+      10
     ],
     [
       "Igor Dodon",
-      4
-    ],
-    [
-      "Energie / Gazprom / Moldovagaz",
       3
     ]
   ],
