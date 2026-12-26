@@ -1,34 +1,22 @@
-# Moldova Watch — 2026-12-25
+# Moldova Watch — 2026-12-26
 
-*3 semnale noi din 1 surse.*
+*0 semnale noi din 0 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
-- **Maia Sandu** — 22 aparitii
-- **Alexandr Stoianoglo** — 10 aparitii
+- **Maia Sandu** — 19 aparitii
+- **Alexandr Stoianoglo** — 9 aparitii
 - **Igor Dodon** — 3 aparitii
 
 ## ⭐ Priority
 
-- [[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat](https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/) (Fri, 25 De) — Vladimir Plahotniuc **[9.5]**
-- [[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю](https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu) (Fri, 25 De) — Maia Sandu **[7.9]**
-- [[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты](https://newsmaker.md/ru/video-10) (Thu, 24 De) — Maia Sandu **[7.9]**
-
-## 👤 Pe entitate
-
-### Maia Sandu (2)
-- [[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю](https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu) (Fri, 25 De) — Maia Sandu
-- [[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты](https://newsmaker.md/ru/video-10) (Thu, 24 De) — Maia Sandu
-
-### Vladimir Plahotniuc (1)
-- [[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat](https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/) (Fri, 25 De) — Vladimir Plahotniuc
+_Nimic nou azi._
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (3)
-- [[Ziarul de Garda] Două dosare penale ale lui Vladimir Andronachi, examinate de judecători cu rezultate negative la evaluare. Un magistrat a fost suspendat, iar altul urmează să fie reevaluat](https://www.zdg.md/stiri/doua-dosare-penale-ale-lui-vladimir-andronachi-examinate-de-judecatori-cu-rezultate-negative-la-evaluare-un-magistrat-a-fost-suspendat-iar-altul-urmeaza-sa-fie-reevaluat/) (Fri, 25 De) — Vladimir Plahotniuc
-- [[NewsMaker] «Давайте ценить то, что у нас есть». Власти Молдовы поздравили с Рождеством по новому стилю](https://newsmaker.md/ru/davaite-czenit-to-chto-u-nas-est-vlasti-moldovy-pozdravili-s-rojdestvom-po-novomu-stilyu) (Fri, 25 De) — Maia Sandu
-- [[NewsMaker] (ВИДЕО) Холод в президентуре помог Молдове?/Пьорко: треть Плана роста получена, все кластеры открыты](https://newsmaker.md/ru/video-10) (Thu, 24 De) — Maia Sandu
+## ⚠️ Erori la fetch
+
+- GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))
 
 ---
-_Generat automat de moldova-watch la 2026-12-25T14:09:31.716020+00:00._
+_Generat automat de moldova-watch la 2026-12-26T13:33:08.172553+00:00._
