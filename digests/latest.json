@@ -1,29 +1,13 @@
 {
-  "generated": "2026-12-28T17:02:37.351993+00:00",
-  "count": 3,
+  "generated": "2026-12-29T15:18:08.553826+00:00",
+  "count": 2,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] VIDEO/ „Astăzi nu sunt gata să fac declarații”. Când va fi audiat Igor Dodon în dosarul „Kuliok” și cine este persoana care a solicitat recent să fie audiată ca martor, susținând că deține informații despre acuzațiile aduse acestuia",
-      "url": "https://www.zdg.md/stiri/video-astazi-nu-sunt-gata-sa-fac-declaratii-cand-va-fi-audiat-igor-dodon-in-dosarul-kuliok-si-cine-este-persoana-care-a-solicitat-recent-sa-fie-audiata-ca-martor/",
-      "date": "Mon, 28 Dec 2026 15:30:10 +0000",
-      "summary": "La Curtea Supremă de Justiție (CSJ) a avut loc luni, 28 decembrie, o nouă ședință de judecată în dosarul „Kuliok”. Deși urma să depună declarații în ședința de astăzi, inculpatul Igor Dodon, în prezent deputat socialist, a declarat că nu este pregătit să facă acest lucru și a solicitat instanței „o ",
-      "entities": [
-        "Igor Dodon"
-      ],
-      "tags": [],
-      "score": 8.7,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "e29ab0bfeb0d36ea"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] «Обвинение находится в отчаянии». Додон заявил, что прокуроры пытаются затянуть «дело о кульке»",
-      "url": "https://newsmaker.md/ru/obvinenie-nahoditsya-v-otchayanii-dodon-zayavil-chto-prokurory-pytayutsya-zatyanut-delo-o-kulke",
-      "date": "Mon, 28 Dec 2026 15:01:58 +0000",
-      "summary": "Экс-президент Молдовы Игорь Додон 28 декабря обвинил прокуроров в непрофессионализме и попытке затянуть судебный процесс по так называемому «делу о кульке». В публикации в Telegram он заявил, что был готов дать показания, однако сторона обвинения представила ходатайство о привлечении нового свидетел",
+      "title": "[NewsMaker] (ВИДЕО) Костюк или Додон — будущий президент Молдовы?/Гросу зовет США и Кубу к миру/ Что происходит с HiSky?",
+      "url": "https://newsmaker.md/ru/video-kostyuk-ili-dodon-budushii-prezident-moldovygrosu-zovet-ssha-i-kubu-k-miru-chto-proishodit-s-hisky",
+      "date": "Tue, 29 Dec 2026 13:31:03 +0000",
+      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker!Темы выпуска:— Первая реакция Кишинёва на удар США по Кубе— Молдова просит помощи ЕС в оценке последствий октябрьской кибератаки— 57% молдаван поддерживают вступление в ЕС— Самолёт HiSky, заблокированный в аэропорту Лондона, может возобновить ",
       "entities": [
         "Igor Dodon"
       ],
@@ -32,29 +16,29 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "2d9161ac986af413"
+      "uid": "4d1751a3829206a4"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] «Ни один важный платеж не остановится». Гагаузия с 1 января переходит на временный бюджет",
-      "url": "https://newsmaker.md/ru/ni-odin-vajnyi-platej-ne-ostanovitsya-gagauziya-s-1-yanvarya-perehodit-na-vremennyi-byudjet",
-      "date": "Mon, 28 Dec 2026 16:54:59 +0000",
-      "summary": "С 1 января 2027 года Гагаузия переходит на временный бюджет. Соответствующее постановление Исполнительный комитет автономии принял 28 декабря, поскольку основной финансовый документ на следующий год еще не утвердили. Башкан Александр Стояногло заверил, что все ключевые выплаты продолжат поступать во",
+      "title": "[NewsMaker] Кто может стать новым президентом Молдовы? Опрос iData",
+      "url": "https://newsmaker.md/ru/za-kogo-progolosovali-by-jiteli-moldovy-na-prezidentskih-vyborah-opros-idata",
+      "date": "Tue, 29 Dec 2026 12:13:56 +0000",
+      "summary": "Если бы в Молдове в ближайшее воскресенье состоялись президентские выборы, то во второй тур прошли бы лидер Партии социалистов (ПСРМ) Игорь Додон, и лидер партии «Демократия дома» Василе Костюк. При этом почти четверть респондентов не знают, за кого отдали бы свой голос. Об этом свидетельствуют резу",
       "entities": [
-        "Alexandr Stoianoglo"
+        "Igor Dodon"
       ],
       "tags": [],
-      "score": 7.9,
+      "score": 8.7,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "55e56b9ae2f64e8b"
+      "uid": "46372dc8afd841d6"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      19
+      18
     ],
     [
       "Alexandr Stoianoglo",
@@ -62,7 +46,7 @@
     ],
     [
       "Igor Dodon",
-      5
+      7
     ]
   ],
   "errors": []

@@ -1,34 +1,29 @@
-# Moldova Watch — 2026-12-28
+# Moldova Watch — 2026-12-29
 
-*3 semnale noi din 1 surse.*
+*2 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
-- **Maia Sandu** — 19 aparitii
+- **Maia Sandu** — 18 aparitii
 - **Alexandr Stoianoglo** — 10 aparitii
-- **Igor Dodon** — 5 aparitii
+- **Igor Dodon** — 7 aparitii
 
 ## ⭐ Priority
 
-- [[Ziarul de Garda] VIDEO/ „Astăzi nu sunt gata să fac declarații”. Când va fi audiat Igor Dodon în dosarul „Kuliok” și cine este persoana care a solicitat recent să fie audiată ca martor, susținând că deține informații despre acuzațiile aduse acestuia](https://www.zdg.md/stiri/video-astazi-nu-sunt-gata-sa-fac-declaratii-cand-va-fi-audiat-igor-dodon-in-dosarul-kuliok-si-cine-este-persoana-care-a-solicitat-recent-sa-fie-audiata-ca-martor/) (Mon, 28 De) — Igor Dodon **[8.7]**
-- [[NewsMaker] «Обвинение находится в отчаянии». Додон заявил, что прокуроры пытаются затянуть «дело о кульке»](https://newsmaker.md/ru/obvinenie-nahoditsya-v-otchayanii-dodon-zayavil-chto-prokurory-pytayutsya-zatyanut-delo-o-kulke) (Mon, 28 De) — Igor Dodon **[8.7]**
-- [[NewsMaker] «Ни один важный платеж не остановится». Гагаузия с 1 января переходит на временный бюджет](https://newsmaker.md/ru/ni-odin-vajnyi-platej-ne-ostanovitsya-gagauziya-s-1-yanvarya-perehodit-na-vremennyi-byudjet) (Mon, 28 De) — Alexandr Stoianoglo **[7.9]**
+- [[NewsMaker] (ВИДЕО) Костюк или Додон — будущий президент Молдовы?/Гросу зовет США и Кубу к миру/ Что происходит с HiSky?](https://newsmaker.md/ru/video-kostyuk-ili-dodon-budushii-prezident-moldovygrosu-zovet-ssha-i-kubu-k-miru-chto-proishodit-s-hisky) (Tue, 29 De) — Igor Dodon **[8.7]**
+- [[NewsMaker] Кто может стать новым президентом Молдовы? Опрос iData](https://newsmaker.md/ru/za-kogo-progolosovali-by-jiteli-moldovy-na-prezidentskih-vyborah-opros-idata) (Tue, 29 De) — Igor Dodon **[8.7]**
 
 ## 👤 Pe entitate
 
 ### Igor Dodon (2)
-- [[Ziarul de Garda] VIDEO/ „Astăzi nu sunt gata să fac declarații”. Când va fi audiat Igor Dodon în dosarul „Kuliok” și cine este persoana care a solicitat recent să fie audiată ca martor, susținând că deține informații despre acuzațiile aduse acestuia](https://www.zdg.md/stiri/video-astazi-nu-sunt-gata-sa-fac-declaratii-cand-va-fi-audiat-igor-dodon-in-dosarul-kuliok-si-cine-este-persoana-care-a-solicitat-recent-sa-fie-audiata-ca-martor/) (Mon, 28 De) — Igor Dodon
-- [[NewsMaker] «Обвинение находится в отчаянии». Додон заявил, что прокуроры пытаются затянуть «дело о кульке»](https://newsmaker.md/ru/obvinenie-nahoditsya-v-otchayanii-dodon-zayavil-chto-prokurory-pytayutsya-zatyanut-delo-o-kulke) (Mon, 28 De) — Igor Dodon
-
-### Alexandr Stoianoglo (1)
-- [[NewsMaker] «Ни один важный платеж не остановится». Гагаузия с 1 января переходит на временный бюджет](https://newsmaker.md/ru/ni-odin-vajnyi-platej-ne-ostanovitsya-gagauziya-s-1-yanvarya-perehodit-na-vremennyi-byudjet) (Mon, 28 De) — Alexandr Stoianoglo
+- [[NewsMaker] (ВИДЕО) Костюк или Додон — будущий президент Молдовы?/Гросу зовет США и Кубу к миру/ Что происходит с HiSky?](https://newsmaker.md/ru/video-kostyuk-ili-dodon-budushii-prezident-moldovygrosu-zovet-ssha-i-kubu-k-miru-chto-proishodit-s-hisky) (Tue, 29 De) — Igor Dodon
+- [[NewsMaker] Кто может стать новым президентом Молдовы? Опрос iData](https://newsmaker.md/ru/za-kogo-progolosovali-by-jiteli-moldovy-na-prezidentskih-vyborah-opros-idata) (Tue, 29 De) — Igor Dodon
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (3)
-- [[Ziarul de Garda] VIDEO/ „Astăzi nu sunt gata să fac declarații”. Când va fi audiat Igor Dodon în dosarul „Kuliok” și cine este persoana care a solicitat recent să fie audiată ca martor, susținând că deține informații despre acuzațiile aduse acestuia](https://www.zdg.md/stiri/video-astazi-nu-sunt-gata-sa-fac-declaratii-cand-va-fi-audiat-igor-dodon-in-dosarul-kuliok-si-cine-este-persoana-care-a-solicitat-recent-sa-fie-audiata-ca-martor/) (Mon, 28 De) — Igor Dodon
-- [[NewsMaker] «Обвинение находится в отчаянии». Додон заявил, что прокуроры пытаются затянуть «дело о кульке»](https://newsmaker.md/ru/obvinenie-nahoditsya-v-otchayanii-dodon-zayavil-chto-prokurory-pytayutsya-zatyanut-delo-o-kulke) (Mon, 28 De) — Igor Dodon
-- [[NewsMaker] «Ни один важный платеж не остановится». Гагаузия с 1 января переходит на временный бюджет](https://newsmaker.md/ru/ni-odin-vajnyi-platej-ne-ostanovitsya-gagauziya-s-1-yanvarya-perehodit-na-vremennyi-byudjet) (Mon, 28 De) — Alexandr Stoianoglo
+### MD Press (2)
+- [[NewsMaker] (ВИДЕО) Костюк или Додон — будущий президент Молдовы?/Гросу зовет США и Кубу к миру/ Что происходит с HiSky?](https://newsmaker.md/ru/video-kostyuk-ili-dodon-budushii-prezident-moldovygrosu-zovet-ssha-i-kubu-k-miru-chto-proishodit-s-hisky) (Tue, 29 De) — Igor Dodon
+- [[NewsMaker] Кто может стать новым президентом Молдовы? Опрос iData](https://newsmaker.md/ru/za-kogo-progolosovali-by-jiteli-moldovy-na-prezidentskih-vyborah-opros-idata) (Tue, 29 De) — Igor Dodon
 
 ---
-_Generat automat de moldova-watch la 2026-12-28T17:02:37.351517+00:00._
+_Generat automat de moldova-watch la 2026-12-29T15:18:08.553593+00:00._
