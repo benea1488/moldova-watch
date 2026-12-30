@@ -1,44 +1,77 @@
 {
-  "generated": "2026-12-29T15:18:08.553826+00:00",
-  "count": 2,
+  "generated": "2026-12-30T14:36:26.948939+00:00",
+  "count": 4,
   "items": [
     {
       "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Костюк или Додон — будущий президент Молдовы?/Гросу зовет США и Кубу к миру/ Что происходит с HiSky?",
-      "url": "https://newsmaker.md/ru/video-kostyuk-ili-dodon-budushii-prezident-moldovygrosu-zovet-ssha-i-kubu-k-miru-chto-proishodit-s-hisky",
-      "date": "Tue, 29 Dec 2026 13:31:03 +0000",
-      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker!Темы выпуска:— Первая реакция Кишинёва на удар США по Кубе— Молдова просит помощи ЕС в оценке последствий октябрьской кибератаки— 57% молдаван поддерживают вступление в ЕС— Самолёт HiSky, заблокированный в аэропорту Лондона, может возобновить ",
+      "title": "[NewsMaker] (ВИДЕО) Санду верит в Стояногло?/ Банки заплатят за Prima Casă/ Депутаты жили в «абсолютной бедности»",
+      "url": "https://newsmaker.md/ru/video-sandu-verit-v-stoyanoglo-banki-zaplatyat-za-prima-cas%c4%83-deputaty-jili-v-absolyutnoi-bednosti",
+      "date": "Wed, 30 Dec 2026 14:07:58 +0000",
+      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker! Темы выпуска: — Владимир Митру займет место Стояногло в парламенте — Молдова зависит от ЛЭП Исакча-Вулканешты после повреждения энергосвязей с Украиной — Тофан: банки разделят с заемщиками нагрузку от повышения ставок по «Prima Casă» — Что Де",
       "entities": [
-        "Igor Dodon"
+        "Maia Sandu",
+        "Alexandr Stoianoglo"
       ],
       "tags": [],
-      "score": 8.7,
+      "score": 10.3,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "4d1751a3829206a4"
+      "uid": "f8d8052191d6b80b"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] Кто может стать новым президентом Молдовы? Опрос iData",
-      "url": "https://newsmaker.md/ru/za-kogo-progolosovali-by-jiteli-moldovy-na-prezidentskih-vyborah-opros-idata",
-      "date": "Tue, 29 Dec 2026 12:13:56 +0000",
-      "summary": "Если бы в Молдове в ближайшее воскресенье состоялись президентские выборы, то во второй тур прошли бы лидер Партии социалистов (ПСРМ) Игорь Додон, и лидер партии «Демократия дома» Василе Костюк. При этом почти четверть респондентов не знают, за кого отдали бы свой голос. Об этом свидетельствуют резу",
+      "title": "[Ziarul de Garda] Fostul consilier al lui Ion Ceban și membru al MAN, Vladimir Mitru, anunță că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo",
+      "url": "https://www.zdg.md/stiri/fostul-consilier-al-lui-ion-ceban-si-membru-al-man-vladimir-mitru-anunta-ca-accepta-mandatul-de-deputat-devenit-vacant-dupa-demisia-lui-alexandr-stoianoglo/",
+      "date": "Wed, 30 Dec 2026 12:31:25 +0000",
+      "summary": "Vladimir Mitru, ales pe lista Blocului electoral „Alternativa”, a anunțat că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo, ales în funcția de bașcan al Găgăuziei. Mitru a declarat pentru IPN că, după validarea mandatului, va activa în Parlament ca deputat neafilia",
       "entities": [
-        "Igor Dodon"
+        "Alexandr Stoianoglo"
       ],
       "tags": [],
-      "score": 8.7,
+      "score": 7.9,
+      "meta": {
+        "outlet": "Ziarul de Garda"
+      },
+      "uid": "44a4772f057b52ac"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] «Почему-то НСГ у нас распределяет деньги». Стояногло намерен пересмотреть положения и готов к «спорам»",
+      "url": "https://newsmaker.md/ru/pochemu-to-nsg-u-nas-prevratilos-v-strukturu-kotoraya-raspredelyaet-dengi-stoyanoglo-nameren-peresmotret-polojeniya-i-gotov-k-sporam",
+      "date": "Wed, 30 Dec 2026 13:07:42 +0000",
+      "summary": "Башкан Гагаузии Александр Стояногло намерен остановить практику того, чтобы Народное собрание Гагаузии (НСГ) распределяло деньги в автономии. Стояногло в эфире GRT 30 декабря допустил, что во время обсуждения этого вопроса с НСГ могут возникнуть споры, главное — чтобы они проходили в рамках закона, ",
+      "entities": [
+        "Alexandr Stoianoglo"
+      ],
+      "tags": [],
+      "score": 7.9,
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "46372dc8afd841d6"
+      "uid": "e7a87cbc29d719cf"
+    },
+    {
+      "source": "MD Press",
+      "title": "[NewsMaker] Кадровые перестановки в Тирасполе. Нягу назначил «министром юстиции» человека, лишенного гражданства Молдовы",
+      "url": "https://newsmaker.md/ru/kadrovye-perestanovki-v-tiraspole-nyagu-naznachil-ministrom-yusticzii-cheloveka-lishennogo-grajdanstva-moldovy",
+      "date": "Wed, 30 Dec 2026 13:00:18 +0000",
+      "summary": "Лидер приднестровского региона Виталий Нягу 30 декабря назначил новых руководителей непризнанных структур внутренних дел, юстиции и таможни. Среди них — Владислав Жук, новый «министр юстиции», которого президент Майя Санду в феврале 2026 года лишила гражданства Молдовы. Еще три руководителя ведомств",
+      "entities": [
+        "Maia Sandu"
+      ],
+      "tags": [],
+      "score": 7.9,
+      "meta": {
+        "outlet": "NewsMaker"
+      },
+      "uid": "371c58242d3a1723"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      18
+      15
     ],
     [
       "Alexandr Stoianoglo",
