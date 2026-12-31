@@ -1,62 +1,45 @@
 {
-  "generated": "2026-12-30T14:36:26.948939+00:00",
-  "count": 4,
+  "generated": "2026-12-31T14:48:11.515735+00:00",
+  "count": 3,
   "items": [
     {
       "source": "MD Press",
-      "title": "[NewsMaker] (ВИДЕО) Санду верит в Стояногло?/ Банки заплатят за Prima Casă/ Депутаты жили в «абсолютной бедности»",
-      "url": "https://newsmaker.md/ru/video-sandu-verit-v-stoyanoglo-banki-zaplatyat-za-prima-cas%c4%83-deputaty-jili-v-absolyutnoi-bednosti",
-      "date": "Wed, 30 Dec 2026 14:07:58 +0000",
-      "summary": "Главные новости Молдовы и мира в новом выпуске NewsMaker! Темы выпуска: — Владимир Митру займет место Стояногло в парламенте — Молдова зависит от ЛЭП Исакча-Вулканешты после повреждения энергосвязей с Украиной — Тофан: банки разделят с заемщиками нагрузку от повышения ставок по «Prima Casă» — Что Де",
+      "title": "[Ziarul de Garda] Finul lui Plahotniuc, trimis pe banca acuzaților: dosarul de îmbogățire ilicită a ajuns în instanță",
+      "url": "https://www.zdg.md/stiri/stiri-justitie/finul-lui-plahotniuc-trimis-pe-banca-acuzatilor-dosarul-de-imbogatire-ilicita-a-ajuns-in-instanta/",
+      "date": "Thu, 31 Dec 2026 11:46:03 +0000",
+      "summary": "Dosarul fostului ministru al Economiei, deputat și președinte al Parlamentului, Andrian Candu, a ajuns în instanță în ultima zi a anului, pe 31 decembrie, la mai bine de patru ani de la perchezițiile desfășurate de oamenii legii. Finul de cununie al ex-președintelui partidului Democrat din Moldova (",
       "entities": [
-        "Maia Sandu",
-        "Alexandr Stoianoglo"
+        "Vladimir Plahotniuc"
       ],
       "tags": [],
-      "score": 10.3,
-      "meta": {
-        "outlet": "NewsMaker"
-      },
-      "uid": "f8d8052191d6b80b"
-    },
-    {
-      "source": "MD Press",
-      "title": "[Ziarul de Garda] Fostul consilier al lui Ion Ceban și membru al MAN, Vladimir Mitru, anunță că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo",
-      "url": "https://www.zdg.md/stiri/fostul-consilier-al-lui-ion-ceban-si-membru-al-man-vladimir-mitru-anunta-ca-accepta-mandatul-de-deputat-devenit-vacant-dupa-demisia-lui-alexandr-stoianoglo/",
-      "date": "Wed, 30 Dec 2026 12:31:25 +0000",
-      "summary": "Vladimir Mitru, ales pe lista Blocului electoral „Alternativa”, a anunțat că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo, ales în funcția de bașcan al Găgăuziei. Mitru a declarat pentru IPN că, după validarea mandatului, va activa în Parlament ca deputat neafilia",
-      "entities": [
-        "Alexandr Stoianoglo"
-      ],
-      "tags": [],
-      "score": 7.9,
+      "score": 9.5,
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "44a4772f057b52ac"
+      "uid": "7beb4cee4e8a6729"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] «Почему-то НСГ у нас распределяет деньги». Стояногло намерен пересмотреть положения и готов к «спорам»",
-      "url": "https://newsmaker.md/ru/pochemu-to-nsg-u-nas-prevratilos-v-strukturu-kotoraya-raspredelyaet-dengi-stoyanoglo-nameren-peresmotret-polojeniya-i-gotov-k-sporam",
-      "date": "Wed, 30 Dec 2026 13:07:42 +0000",
-      "summary": "Башкан Гагаузии Александр Стояногло намерен остановить практику того, чтобы Народное собрание Гагаузии (НСГ) распределяло деньги в автономии. Стояногло в эфире GRT 30 декабря допустил, что во время обсуждения этого вопроса с НСГ могут возникнуть споры, главное — чтобы они проходили в рамках закона, ",
+      "title": "[Ziarul de Garda] TOP/ Cele mai urmărite investigații pe site-ul zdg.md în 2026",
+      "url": "https://www.zdg.md/blog/viata-redactiei/top-cele-mai-urmarite-investigatii-pe-site-ul-zdg-md-in-2026/",
+      "date": "Thu, 31 Dec 2026 11:27:00 +0000",
+      "summary": "În 2026, cele mai citite investigații publicate pe site-ul zdg.md au fost despre averea lui Ilan Șor, cazul camionului cu armament de la vamă, preotul Andrei Caramalău, tânărul care a comis un accident mortal pe bd. Grigore Vieru din capitală și despre cum firme afiliate unor funcționari din cadrul ",
       "entities": [
-        "Alexandr Stoianoglo"
+        "Ilan Shor"
       ],
       "tags": [],
-      "score": 7.9,
+      "score": 9.5,
       "meta": {
-        "outlet": "NewsMaker"
+        "outlet": "Ziarul de Garda"
       },
-      "uid": "e7a87cbc29d719cf"
+      "uid": "a8069bdfecdc552b"
     },
     {
       "source": "MD Press",
-      "title": "[NewsMaker] Кадровые перестановки в Тирасполе. Нягу назначил «министром юстиции» человека, лишенного гражданства Молдовы",
-      "url": "https://newsmaker.md/ru/kadrovye-perestanovki-v-tiraspole-nyagu-naznachil-ministrom-yusticzii-cheloveka-lishennogo-grajdanstva-moldovy",
-      "date": "Wed, 30 Dec 2026 13:00:18 +0000",
-      "summary": "Лидер приднестровского региона Виталий Нягу 30 декабря назначил новых руководителей непризнанных структур внутренних дел, юстиции и таможни. Среди них — Владислав Жук, новый «министр юстиции», которого президент Майя Санду в феврале 2026 года лишила гражданства Молдовы. Еще три руководителя ведомств",
+      "title": "[NewsMaker] У Санду новый советник по связям с общественностью. Кто такая Елизавета Брагуца?",
+      "url": "https://newsmaker.md/ru/u-sandu-novyi-sovetnik-po-svyazyam-s-obshestvennostyu-kto-takaya-elizaveta-bragucza",
+      "date": "Thu, 31 Dec 2026 11:07:53 +0000",
+      "summary": "Президент Молдовы Майя Санду назначила Елизавету Брагуцу своим советником по связям с общественностью. Согласно указу, который подписала глава государства, Брагуца приступит к исполнению обязанностей 1 января 2027 года. Как сообщили в администрации президента, Елизавета Брагуца имеет более восьми ле",
       "entities": [
         "Maia Sandu"
       ],
@@ -65,21 +48,29 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "371c58242d3a1723"
+      "uid": "216d90ed9abeb215"
     }
   ],
   "momentum": [
     [
       "Maia Sandu",
-      15
+      16
     ],
     [
       "Alexandr Stoianoglo",
-      10
+      9
     ],
     [
       "Igor Dodon",
       7
+    ],
+    [
+      "Ilan Shor",
+      3
+    ],
+    [
+      "Vladimir Plahotniuc",
+      3
     ]
   ],
   "errors": []

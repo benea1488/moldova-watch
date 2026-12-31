@@ -1,38 +1,38 @@
-# Moldova Watch — 2026-12-30
+# Moldova Watch — 2026-12-31
 
-*4 semnale noi din 1 surse.*
+*3 semnale noi din 1 surse.*
 
 ## 📈 Momentum (ultimele 14 zile)
 
-- **Maia Sandu** — 15 aparitii
-- **Alexandr Stoianoglo** — 10 aparitii
+- **Maia Sandu** — 16 aparitii
+- **Alexandr Stoianoglo** — 9 aparitii
 - **Igor Dodon** — 7 aparitii
+- **Ilan Shor** — 3 aparitii
+- **Vladimir Plahotniuc** — 3 aparitii
 
 ## ⭐ Priority
 
-- [[NewsMaker] (ВИДЕО) Санду верит в Стояногло?/ Банки заплатят за Prima Casă/ Депутаты жили в «абсолютной бедности»](https://newsmaker.md/ru/video-sandu-verit-v-stoyanoglo-banki-zaplatyat-za-prima-cas%c4%83-deputaty-jili-v-absolyutnoi-bednosti) (Wed, 30 De) — Maia Sandu, Alexandr Stoianoglo **[10.3]**
-- [[Ziarul de Garda] Fostul consilier al lui Ion Ceban și membru al MAN, Vladimir Mitru, anunță că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo](https://www.zdg.md/stiri/fostul-consilier-al-lui-ion-ceban-si-membru-al-man-vladimir-mitru-anunta-ca-accepta-mandatul-de-deputat-devenit-vacant-dupa-demisia-lui-alexandr-stoianoglo/) (Wed, 30 De) — Alexandr Stoianoglo **[7.9]**
-- [[NewsMaker] «Почему-то НСГ у нас распределяет деньги». Стояногло намерен пересмотреть положения и готов к «спорам»](https://newsmaker.md/ru/pochemu-to-nsg-u-nas-prevratilos-v-strukturu-kotoraya-raspredelyaet-dengi-stoyanoglo-nameren-peresmotret-polojeniya-i-gotov-k-sporam) (Wed, 30 De) — Alexandr Stoianoglo **[7.9]**
-- [[NewsMaker] Кадровые перестановки в Тирасполе. Нягу назначил «министром юстиции» человека, лишенного гражданства Молдовы](https://newsmaker.md/ru/kadrovye-perestanovki-v-tiraspole-nyagu-naznachil-ministrom-yusticzii-cheloveka-lishennogo-grajdanstva-moldovy) (Wed, 30 De) — Maia Sandu **[7.9]**
+- [[Ziarul de Garda] Finul lui Plahotniuc, trimis pe banca acuzaților: dosarul de îmbogățire ilicită a ajuns în instanță](https://www.zdg.md/stiri/stiri-justitie/finul-lui-plahotniuc-trimis-pe-banca-acuzatilor-dosarul-de-imbogatire-ilicita-a-ajuns-in-instanta/) (Thu, 31 De) — Vladimir Plahotniuc **[9.5]**
+- [[Ziarul de Garda] TOP/ Cele mai urmărite investigații pe site-ul zdg.md în 2026](https://www.zdg.md/blog/viata-redactiei/top-cele-mai-urmarite-investigatii-pe-site-ul-zdg-md-in-2026/) (Thu, 31 De) — Ilan Shor **[9.5]**
+- [[NewsMaker] У Санду новый советник по связям с общественностью. Кто такая Елизавета Брагуца?](https://newsmaker.md/ru/u-sandu-novyi-sovetnik-po-svyazyam-s-obshestvennostyu-kto-takaya-elizaveta-bragucza) (Thu, 31 De) — Maia Sandu **[7.9]**
 
 ## 👤 Pe entitate
 
-### Alexandr Stoianoglo (3)
-- [[NewsMaker] (ВИДЕО) Санду верит в Стояногло?/ Банки заплатят за Prima Casă/ Депутаты жили в «абсолютной бедности»](https://newsmaker.md/ru/video-sandu-verit-v-stoyanoglo-banki-zaplatyat-za-prima-cas%c4%83-deputaty-jili-v-absolyutnoi-bednosti) (Wed, 30 De) — Maia Sandu, Alexandr Stoianoglo
-- [[Ziarul de Garda] Fostul consilier al lui Ion Ceban și membru al MAN, Vladimir Mitru, anunță că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo](https://www.zdg.md/stiri/fostul-consilier-al-lui-ion-ceban-si-membru-al-man-vladimir-mitru-anunta-ca-accepta-mandatul-de-deputat-devenit-vacant-dupa-demisia-lui-alexandr-stoianoglo/) (Wed, 30 De) — Alexandr Stoianoglo
-- [[NewsMaker] «Почему-то НСГ у нас распределяет деньги». Стояногло намерен пересмотреть положения и готов к «спорам»](https://newsmaker.md/ru/pochemu-to-nsg-u-nas-prevratilos-v-strukturu-kotoraya-raspredelyaet-dengi-stoyanoglo-nameren-peresmotret-polojeniya-i-gotov-k-sporam) (Wed, 30 De) — Alexandr Stoianoglo
+### Vladimir Plahotniuc (1)
+- [[Ziarul de Garda] Finul lui Plahotniuc, trimis pe banca acuzaților: dosarul de îmbogățire ilicită a ajuns în instanță](https://www.zdg.md/stiri/stiri-justitie/finul-lui-plahotniuc-trimis-pe-banca-acuzatilor-dosarul-de-imbogatire-ilicita-a-ajuns-in-instanta/) (Thu, 31 De) — Vladimir Plahotniuc
 
-### Maia Sandu (2)
-- [[NewsMaker] (ВИДЕО) Санду верит в Стояногло?/ Банки заплатят за Prima Casă/ Депутаты жили в «абсолютной бедности»](https://newsmaker.md/ru/video-sandu-verit-v-stoyanoglo-banki-zaplatyat-za-prima-cas%c4%83-deputaty-jili-v-absolyutnoi-bednosti) (Wed, 30 De) — Maia Sandu, Alexandr Stoianoglo
-- [[NewsMaker] Кадровые перестановки в Тирасполе. Нягу назначил «министром юстиции» человека, лишенного гражданства Молдовы](https://newsmaker.md/ru/kadrovye-perestanovki-v-tiraspole-nyagu-naznachil-ministrom-yusticzii-cheloveka-lishennogo-grajdanstva-moldovy) (Wed, 30 De) — Maia Sandu
+### Ilan Shor (1)
+- [[Ziarul de Garda] TOP/ Cele mai urmărite investigații pe site-ul zdg.md în 2026](https://www.zdg.md/blog/viata-redactiei/top-cele-mai-urmarite-investigatii-pe-site-ul-zdg-md-in-2026/) (Thu, 31 De) — Ilan Shor
+
+### Maia Sandu (1)
+- [[NewsMaker] У Санду новый советник по связям с общественностью. Кто такая Елизавета Брагуца?](https://newsmaker.md/ru/u-sandu-novyi-sovetnik-po-svyazyam-s-obshestvennostyu-kto-takaya-elizaveta-bragucza) (Thu, 31 De) — Maia Sandu
 
 ## 🗂️ Toate, pe sursa
 
-### MD Press (4)
-- [[NewsMaker] (ВИДЕО) Санду верит в Стояногло?/ Банки заплатят за Prima Casă/ Депутаты жили в «абсолютной бедности»](https://newsmaker.md/ru/video-sandu-verit-v-stoyanoglo-banki-zaplatyat-za-prima-cas%c4%83-deputaty-jili-v-absolyutnoi-bednosti) (Wed, 30 De) — Maia Sandu, Alexandr Stoianoglo
-- [[Ziarul de Garda] Fostul consilier al lui Ion Ceban și membru al MAN, Vladimir Mitru, anunță că acceptă mandatul de deputat, devenit vacant după demisia lui Alexandr Stoianoglo](https://www.zdg.md/stiri/fostul-consilier-al-lui-ion-ceban-si-membru-al-man-vladimir-mitru-anunta-ca-accepta-mandatul-de-deputat-devenit-vacant-dupa-demisia-lui-alexandr-stoianoglo/) (Wed, 30 De) — Alexandr Stoianoglo
-- [[NewsMaker] «Почему-то НСГ у нас распределяет деньги». Стояногло намерен пересмотреть положения и готов к «спорам»](https://newsmaker.md/ru/pochemu-to-nsg-u-nas-prevratilos-v-strukturu-kotoraya-raspredelyaet-dengi-stoyanoglo-nameren-peresmotret-polojeniya-i-gotov-k-sporam) (Wed, 30 De) — Alexandr Stoianoglo
-- [[NewsMaker] Кадровые перестановки в Тирасполе. Нягу назначил «министром юстиции» человека, лишенного гражданства Молдовы](https://newsmaker.md/ru/kadrovye-perestanovki-v-tiraspole-nyagu-naznachil-ministrom-yusticzii-cheloveka-lishennogo-grajdanstva-moldovy) (Wed, 30 De) — Maia Sandu
+### MD Press (3)
+- [[Ziarul de Garda] Finul lui Plahotniuc, trimis pe banca acuzaților: dosarul de îmbogățire ilicită a ajuns în instanță](https://www.zdg.md/stiri/stiri-justitie/finul-lui-plahotniuc-trimis-pe-banca-acuzatilor-dosarul-de-imbogatire-ilicita-a-ajuns-in-instanta/) (Thu, 31 De) — Vladimir Plahotniuc
+- [[Ziarul de Garda] TOP/ Cele mai urmărite investigații pe site-ul zdg.md în 2026](https://www.zdg.md/blog/viata-redactiei/top-cele-mai-urmarite-investigatii-pe-site-ul-zdg-md-in-2026/) (Thu, 31 De) — Ilan Shor
+- [[NewsMaker] У Санду новый советник по связям с общественностью. Кто такая Елизавета Брагуца?](https://newsmaker.md/ru/u-sandu-novyi-sovetnik-po-svyazyam-s-obshestvennostyu-kto-takaya-elizaveta-bragucza) (Thu, 31 De) — Maia Sandu
 
 ---
-_Generat automat de moldova-watch la 2026-12-30T14:36:26.946375+00:00._
+_Generat automat de moldova-watch la 2026-12-31T14:48:11.515178+00:00._
