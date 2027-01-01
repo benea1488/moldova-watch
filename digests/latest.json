@@ -1,45 +1,29 @@
 {
-  "generated": "2026-12-31T14:48:11.515735+00:00",
-  "count": 3,
+  "generated": "2027-01-01T15:14:15.348715+00:00",
+  "count": 2,
   "items": [
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] Finul lui Plahotniuc, trimis pe banca acuzaților: dosarul de îmbogățire ilicită a ajuns în instanță",
-      "url": "https://www.zdg.md/stiri/stiri-justitie/finul-lui-plahotniuc-trimis-pe-banca-acuzatilor-dosarul-de-imbogatire-ilicita-a-ajuns-in-instanta/",
-      "date": "Thu, 31 Dec 2026 11:46:03 +0000",
-      "summary": "Dosarul fostului ministru al Economiei, deputat și președinte al Parlamentului, Andrian Candu, a ajuns în instanță în ultima zi a anului, pe 31 decembrie, la mai bine de patru ani de la perchezițiile desfășurate de oamenii legii. Finul de cununie al ex-președintelui partidului Democrat din Moldova (",
+      "title": "[Ziarul de Garda] România marchează 20 de ani de la aderarea la UE. Maia Sandu: „Am urmărit cu bucurie și cu mândrie transformarea țării”",
+      "url": "https://www.zdg.md/stiri/politic/romania-marcheaza-20-de-ani-de-la-aderarea-la-ue-maia-sandu-am-urmarit-cu-bucurie-si-cu-mandrie-transformarea-tarii/",
+      "date": "Fri, 01 Jan 2027 10:28:52 +0000",
+      "summary": "România marchează astăzi, 1 ianuarie 2027, 20 de ani de la aderarea la Uniunea Europeană. Cu această ocazie, președinta Republicii Moldova, Maia Sandu, a transmis un mesaj de felicitare, în care a evidențiat transformările economice și sociale prin care a trecut țara vecină în ultimele două decenii.",
       "entities": [
-        "Vladimir Plahotniuc"
+        "Maia Sandu"
       ],
       "tags": [],
-      "score": 9.5,
+      "score": 7.9,
       "meta": {
         "outlet": "Ziarul de Garda"
       },
-      "uid": "7beb4cee4e8a6729"
+      "uid": "6aa5933af1849225"
     },
     {
       "source": "MD Press",
-      "title": "[Ziarul de Garda] TOP/ Cele mai urmărite investigații pe site-ul zdg.md în 2026",
-      "url": "https://www.zdg.md/blog/viata-redactiei/top-cele-mai-urmarite-investigatii-pe-site-ul-zdg-md-in-2026/",
-      "date": "Thu, 31 Dec 2026 11:27:00 +0000",
-      "summary": "În 2026, cele mai citite investigații publicate pe site-ul zdg.md au fost despre averea lui Ilan Șor, cazul camionului cu armament de la vamă, preotul Andrei Caramalău, tânărul care a comis un accident mortal pe bd. Grigore Vieru din capitală și despre cum firme afiliate unor funcționari din cadrul ",
-      "entities": [
-        "Ilan Shor"
-      ],
-      "tags": [],
-      "score": 9.5,
-      "meta": {
-        "outlet": "Ziarul de Garda"
-      },
-      "uid": "a8069bdfecdc552b"
-    },
-    {
-      "source": "MD Press",
-      "title": "[NewsMaker] У Санду новый советник по связям с общественностью. Кто такая Елизавета Брагуца?",
-      "url": "https://newsmaker.md/ru/u-sandu-novyi-sovetnik-po-svyazyam-s-obshestvennostyu-kto-takaya-elizaveta-bragucza",
-      "date": "Thu, 31 Dec 2026 11:07:53 +0000",
-      "summary": "Президент Молдовы Майя Санду назначила Елизавету Брагуцу своим советником по связям с общественностью. Согласно указу, который подписала глава государства, Брагуца приступит к исполнению обязанностей 1 января 2027 года. Как сообщили в администрации президента, Елизавета Брагуца имеет более восьми ле",
+      "title": "[NewsMaker] (ВИДЕО) «Давайте будем достойны будущего, которого заслуживает наша страна». Новогоднее обращение Майи Санду",
+      "url": "https://newsmaker.md/ru/video-davaite-budem-dostoiny-budushego-kotorogo-zaslujivaet-nasha-strana-novogodnee-obrashenie-maii-sandu",
+      "date": "Thu, 31 Dec 2026 22:01:00 +0000",
+      "summary": "Президент Молдовы Майя Санду поздравила граждан с Новым годом. В своей речи глава государства призвала граждан сохранять единство, верить в собственные силы и выбирать солидарность вместо равнодушия, несмотря на трудности и неопределенность. NM публикует полный текст новогоднего обращения президента",
       "entities": [
         "Maia Sandu"
       ],
@@ -48,7 +32,7 @@
       "meta": {
         "outlet": "NewsMaker"
       },
-      "uid": "216d90ed9abeb215"
+      "uid": "7d480ca3fdc5507a"
     }
   ],
   "momentum": [
@@ -58,7 +42,7 @@
     ],
     [
       "Alexandr Stoianoglo",
-      9
+      8
     ],
     [
       "Igor Dodon",
@@ -73,5 +57,7 @@
       3
     ]
   ],
-  "errors": []
+  "errors": [
+    "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28Moldova+OR+Moldovan%29+%28%22Plahotniuc%22+OR+%22Shor%22+OR+%22Tauber%22+OR+%22Dodon%22+OR+%22Voronin%22+OR+%22Filat%22+OR+%22Sandu%22+OR+%22Stoianoglo%22%29&mode=ArtList&maxrecords=40&timespan=7d&format=json&sort=DateDesc (Caused by ResponseError('too many 429 error responses'))"
+  ]
 }
